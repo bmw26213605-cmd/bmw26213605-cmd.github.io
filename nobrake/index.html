@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>노브레끼 | 생활꿀팁·절약 추천템</title>
+<meta name="description" content="노브레끼 영상에서 소개한 생활꿀팁·절약 추천템을 한눈에 모아 둔 무료 링크 허브입니다.">
+<meta name="theme-color" content="#FFD400">
+<meta property="og:title" content="노브레끼 | 생활꿀팁·절약 추천템">
+<meta property="og:description" content="영상에서 소개한 알짜템을 한눈에 모아 뒀어요! 아래 버튼을 누르면 바로 이동합니다.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --cream:#FFF9E8;
+    --yellow:#FFD400;
+    --ink:#111111;
+    --white:#FFFFFF;
+    --muted:#5b5443;
+    --border:2.5px solid #111111;
+    --shadow:4px 4px 0 #111111;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    line-height:1.5;
+    word-break:keep-all;
+  }
+  a{color:inherit;text-decoration:none}
+  button,input{font:inherit}
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px 40px}
+
+  /* ── 상단 헤더 ── */
+  .hero{
+    padding:22px 0 8px;
+    position:relative;
+  }
+  .brand-row{
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  }
+  .logo{
+    display:inline-block;
+    background:var(--yellow);
+    border:var(--border);
+    box-shadow:var(--shadow);
+    border-radius:14px;
+    padding:4px 14px 2px;
+    font-size:clamp(30px,9vw,46px);
+    font-weight:900;
+    letter-spacing:-1.5px;
+    line-height:1.15;
+    transform:rotate(-1.5deg);
+  }
+  .logo-sub{
+    font-size:clamp(13px,3.4vw,16px);
+    font-weight:800;
+    background:var(--white);
+    border:var(--border);
+    border-radius:999px;
+    padding:4px 12px;
+    box-shadow:2px 2px 0 #111;
+    white-space:nowrap;
+  }
+  .lead{
+    margin:18px 0 0;
+    font-size:clamp(15px,4vw,18px);
+    font-weight:700;
+    line-height:1.6;
+  }
+  .lead .hl{
+    background:linear-gradient(transparent 58%, var(--yellow) 58%);
+    padding:0 2px;
+    font-weight:900;
+  }
+  .yt-btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    margin-top:18px;
+    background:#FF3D3D;
+    color:#fff;
+    border:var(--border);
+    box-shadow:var(--shadow);
+    border-radius:14px;
+    padding:12px 16px;
+    font-weight:900;
+    font-size:clamp(15px,4vw,17px);
+    transition:transform .08s ease, box-shadow .08s ease;
+  }
+  .yt-btn:active{transform:translate(4px,4px);box-shadow:0 0 0 #111}
+  .yt-btn .play{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:24px;height:24px;border-radius:6px;background:#fff;color:#FF3D3D;
+    font-size:12px;flex:0 0 auto;
+  }
+
+  /* ── 대가성 문구 ── */
+  .disclosure{
+    margin-top:16px;
+    background:var(--yellow);
+    border:var(--border);
+    box-shadow:3px 3px 0 #111;
+    border-radius:10px;
+    padding:9px 12px;
+    font-size:12.5px;
+    font-weight:700;
+    line-height:1.45;
+  }
+  .disclosure.bottom{
+    margin-top:28px;
+    background:var(--white);
+  }
+
+  /* ── 검색 + 필터 ── */
+  .controls{
+    position:sticky;top:0;z-index:10;
+    background:var(--cream);
+    padding:12px 0 10px;
+    margin-top:8px;
+  }
+  .search-box{
+    display:flex;align-items:center;gap:8px;
+    background:var(--white);
+    border:var(--border);
+    border-radius:12px;
+    padding:0 12px;
+    box-shadow:2px 2px 0 #111;
+  }
+  .search-box span{font-size:17px;flex:0 0 auto}
+  .search-box input{
+    width:100%;
+    border:0;outline:0;background:transparent;
+    padding:11px 0;
+    font-size:16px;font-weight:600;
+    color:var(--ink);
+  }
+  .search-box input::placeholder{color:#9a927e;font-weight:500}
+  .search-clear{
+    border:0;background:transparent;cursor:pointer;
+    font-size:18px;line-height:1;color:#5b5443;
+    padding:6px;display:none;flex:0 0 auto;
+  }
+  .search-clear.show{display:inline-block}
+  .tabs{
+    display:flex;gap:8px;
+    margin-top:10px;
+    overflow-x:auto;
+    padding:2px 2px 4px;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:none;
+  }
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{
+    flex:0 0 auto;
+    background:var(--white);
+    border:var(--border);
+    border-radius:999px;
+    padding:7px 13px;
+    font-size:14px;
+    font-weight:800;
+    cursor:pointer;
+    box-shadow:2px 2px 0 #111;
+    transition:background .1s ease, transform .08s ease, box-shadow .08s ease;
+    white-space:nowrap;
+  }
+  .tab .cnt{
+    display:inline-block;margin-left:4px;
+    font-size:11px;font-weight:900;
+    vertical-align:1px;
+    opacity:.65;
+  }
+  .tab[aria-pressed="true"]{
+    background:var(--yellow);
+    transform:translate(2px,2px);
+    box-shadow:0 0 0 #111;
+  }
+
+  /* ── 섹션 제목 ── */
+  .section-head{
+    display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    margin:20px 0 12px;
+  }
+  .section-title{
+    display:inline-block;
+    background:var(--ink);
+    color:var(--yellow);
+    font-weight:900;
+    font-size:clamp(16px,4.4vw,20px);
+    letter-spacing:-.5px;
+    padding:5px 12px;
+    border-radius:8px;
+    transform:rotate(-1deg);
+  }
+  .new-flag{
+    display:inline-block;
+    background:#FF3D3D;color:#fff;
+    font-size:11px;font-weight:900;letter-spacing:.5px;
+    padding:3px 8px;border-radius:999px;
+    border:2px solid #111;
+    box-shadow:2px 2px 0 #111;
+  }
+  .section-note{
+    width:100%;
+    font-size:13px;font-weight:700;color:var(--muted);
+    margin:2px 0 0;
+  }
+
+  /* ── 묶음 카드 (NEW TOP 5) ── */
+  .bundle{
+    background:var(--yellow);
+    border:var(--border);
+    box-shadow:var(--shadow);
+    border-radius:16px;
+    padding:12px;
+  }
+  .bundle .item-row{
+    display:flex;align-items:center;gap:10px;
+    background:var(--white);
+    border:var(--border);
+    border-radius:12px;
+    padding:10px;
+    margin-top:8px;
+  }
+  .bundle .item-row:first-child{margin-top:0}
+  .num{
+    flex:0 0 auto;
+    width:28px;height:28px;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--yellow);
+    border:2px solid #111;
+    border-radius:8px;
+    font-weight:900;font-size:14px;
+  }
+  .bundle .item-row .info{flex:1 1 auto;min-width:0}
+  .bundle .item-row .cat{
+    display:none;
+  }
+  .item-name{
+    font-size:14.5px;
+    font-weight:800;
+    line-height:1.4;
+    letter-spacing:-.2px;
+  }
+  .go{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;gap:2px;
+    background:var(--yellow);
+    border:var(--border);
+    box-shadow:2px 2px 0 #111;
+    border-radius:10px;
+    padding:7px 10px;
+    font-size:13px;font-weight:900;
+    white-space:nowrap;
+    transition:transform .08s ease, box-shadow .08s ease;
+  }
+  .go:active{transform:translate(2px,2px);box-shadow:0 0 0 #111}
+  .go .arrow{display:inline-block}
+
+  /* ── 일반 카드 그리드 ── */
+  .grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:12px;
+    margin-top:12px;
+  }
+  .card{
+    background:var(--white);
+    border:var(--border);
+    box-shadow:var(--shadow);
+    border-radius:14px;
+    padding:13px 13px 12px;
+    display:flex;flex-direction:column;gap:10px;
+  }
+  .card-top{
+    display:flex;align-items:flex-start;gap:10px;
+  }
+  .emoji{
+    flex:0 0 auto;
+    width:42px;height:42px;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--cream);
+    border:2px solid #111;
+    border-radius:10px;
+    font-size:22px;
+    line-height:1;
+  }
+  .card .info{flex:1 1 auto;min-width:0}
+  .cat{
+    display:inline-block;
+    font-size:11px;font-weight:800;
+    background:var(--cream);
+    border:1.5px solid #111;
+    border-radius:999px;
+    padding:1px 8px;
+    margin-bottom:4px;
+    color:#3a3528;
+  }
+  .card .item-name{font-size:15.5px}
+  .card .go{align-self:flex-end;font-size:14px;padding:8px 13px}
+
+  /* ── 빈 결과 ── */
+  .empty{
+    display:none;
+    text-align:center;
+    background:var(--white);
+    border:var(--border);
+    border-radius:14px;
+    padding:28px 16px;
+    margin-top:12px;
+    font-weight:800;
+    font-size:15px;
+  }
+  .empty.show{display:block}
+  .empty small{display:block;margin-top:6px;font-size:13px;font-weight:600;color:var(--muted)}
+
+  footer.foot{
+    margin-top:18px;
+    text-align:center;
+    font-size:12px;
+    font-weight:700;
+    color:var(--muted);
+    line-height:1.7;
+  }
+  footer.foot .logo-mini{
+    display:inline-block;
+    background:var(--yellow);
+    border:2px solid #111;
+    border-radius:6px;
+    padding:1px 7px;
+    color:#111;
+    font-weight:900;
+    font-size:13px;
+  }
+
+  @media (min-width:560px){
+    .grid{grid-template-columns:1fr 1fr}
+    .wrap{padding:0 20px 48px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 상단 헤더 -->
+  <header class="hero">
+    <div class="brand-row">
+      <div class="logo">노브레끼</div>
+      <div class="logo-sub">생활꿀팁·절약 추천템</div>
+    </div>
+    <p class="lead">영상에서 소개한 <span class="hl">알짜템</span>을 한눈에 모아 뒀어요!<br>아래 버튼을 누르면 바로 이동합니다.</p>
+    <a class="yt-btn" href="https://www.youtube.com/@Nobrake.no1?sub_confirmation=1" target="_blank" rel="noopener">
+      <span class="play" aria-hidden="true">▶</span>
+      노브레끼 유튜브 구독하기
+    </a>
+
+    <!-- 필수 대가성 문구 (상단) -->
+    <div class="disclosure" role="note">✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+  </header>
+
+  <!-- 검색 + 카테고리 필터 -->
+  <div class="controls">
+    <div class="search-box">
+      <span aria-hidden="true">🔍</span>
+      <input id="search" type="search" inputmode="search" autocomplete="off" placeholder="상품 이름으로 찾기 (예: 가습기, 만두)" aria-label="상품 검색">
+      <button id="clearBtn" class="search-clear" type="button" aria-label="검색어 지우기">✕</button>
+    </div>
+    <div class="tabs" role="group" aria-label="카테고리 필터">
+      <button class="tab" type="button" data-filter="all" aria-pressed="true">전체 <span class="cnt">12</span></button>
+      <button class="tab" type="button" data-filter="food" aria-pressed="false">식비·장보기 <span class="cnt">5</span></button>
+      <button class="tab" type="button" data-filter="winter" aria-pressed="false">겨울축제 <span class="cnt">1</span></button>
+      <button class="tab" type="button" data-filter="living" aria-pressed="false">생활꿀팁 <span class="cnt">6</span></button>
+    </div>
+  </div>
+
+  <main>
+    <!-- 🔥 NEW · 식비 절반 쟁여템 TOP 5 -->
+    <section id="bundleSection" aria-labelledby="bundleTitle">
+      <div class="section-head">
+        <span class="new-flag">🔥 NEW · 1/1 공개</span>
+        <h2 id="bundleTitle" class="section-title">식비 절반 쟁여템 TOP 5</h2>
+      </div>
+      <div class="bundle" id="bundle">
+        <a class="item-row" href="https://toss.shopping/_m/thOlC2P8" target="_blank" rel="sponsored noopener" data-cat="food" data-name="허만두 잎새만두 알찬고기 1.4kg + 알찬김치 1.4kg 세트">
+          <span class="num">1</span>
+          <span class="info"><span class="cat">식비·장보기</span><br><span class="item-name">허만두 잎새만두 알찬고기 1.4kg + 알찬김치 1.4kg 세트</span></span>
+          <span class="go">보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item-row" href="https://toss.shopping/_m/1dZiaREm" target="_blank" rel="sponsored noopener" data-cat="food" data-name="천일 김치볶음밥 대용량 3kg">
+          <span class="num">2</span>
+          <span class="info"><span class="cat">식비·장보기</span><br><span class="item-name">천일 김치볶음밥 대용량 3kg</span></span>
+          <span class="go">보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item-row" href="https://toss.shopping/_m/3wCUoCak" target="_blank" rel="sponsored noopener" data-cat="food" data-name="프리본 국내산 꼭지 제거 다진마늘 큐브 155g×3">
+          <span class="num">3</span>
+          <span class="info"><span class="cat">식비·장보기</span><br><span class="item-name">프리본 국내산 꼭지 제거 다진마늘 큐브 155g×3</span></span>
+          <span class="go">보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item-row" href="https://toss.shopping/_m/btI5aUWi" target="_blank" rel="sponsored noopener" data-cat="food" data-name="밥클럽 아침밥 210g×36개">
+          <span class="num">4</span>
+          <span class="info"><span class="cat">식비·장보기</span><br><span class="item-name">밥클럽 아침밥 210g×36개</span></span>
+          <span class="go">보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="item-row" href="https://toss.shopping/_m/52wkKXWn" target="_blank" rel="sponsored noopener" data-cat="food" data-name="사조참치 살코기 100g×4 + 마일드 100g×4 세트">
+          <span class="num">5</span>
+          <span class="info"><span class="cat">식비·장보기</span><br><span class="item-name">사조참치 살코기 100g×4 + 마일드 100g×4 세트</span></span>
+          <span class="go">보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 🔗 카테고리별 추천템 -->
+    <section aria-labelledby="allTitle">
+      <div class="section-head">
+        <h2 id="allTitle" class="section-title">영상에서 소개한 추천템</h2>
+      </div>
+      <div class="grid" id="grid">
+
+        <!-- 🎣 겨울축제 -->
+        <a class="card" href="https://toss.shopping/_m/tySyIp4s" target="_blank" rel="sponsored noopener" data-cat="winter" data-name="릴 낚시대 얼음 산천어 웜 송어 채비 빙어 견지대">
+          <span class="card-top">
+            <span class="emoji" aria-hidden="true">🎣</span>
+            <span class="info">
+              <span class="cat">겨울축제 · 곧 오픈</span><br>
+              <span class="item-name">릴 낚시대 얼음 산천어 웜 송어 채비 빙어 견지대</span>
+            </span>
+          </span>
+          <span class="go">토스쇼핑에서 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <!-- ⚡ 생활·절약템 -->
+        <a class="card" href="https://toss.shopping/_m/nDnP5rOc" target="_blank" rel="sponsored noopener" data-cat="living" data-name="스마텍 고속 무선 미니 맥세이프 보조배터리 10000mAh">
+          <span class="card-top">
+            <span class="emoji" aria-hidden="true">🔋</span>
+            <span class="info">
+              <span class="cat">생활꿀팁 · 배터리</span><br>
+              <span class="item-name">스마텍 고속 무선 미니 맥세이프 보조배터리 10000mAh</span>
+            </span>
+          </span>
+          <span class="go">토스쇼핑에서 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="card" href="https://toss.shopping/_m/ZbxkmMvb" target="_blank" rel="sponsored noopener" data-cat="living" data-name="현관문 엠보싱 방풍 비닐커튼 100×220cm">
+          <span class="card-top">
+            <span class="emoji" aria-hidden="true">🚪</span>
+            <span class="info">
+              <span class="cat">생활꿀팁 · 난방비</span><br>
+              <span class="item-name">현관문 엠보싱 방풍 비닐커튼 100×220cm</span>
+            </span>
+          </span>
+          <span class="go">토스쇼핑에서 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="card" href="https://toss.shopping/_m/HZBnJfj1" target="_blank" rel="sponsored noopener" data-cat="living" data-name="한경희 저소음 무드등 초음파 가습기 4L">
+          <span class="card-top">
+            <span class="emoji" aria-hidden="true">💨</span>
+            <span class="info">
+              <span class="cat">생활꿀팁 · 가습기</span><br>
+              <span class="item-name">한경희 저소음 무드등 초음파 가습기 4L</span>
+            </span>
+          </span>
+          <span class="go">토스쇼핑에서 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="card" href="https://toss.shopping/_m/n4OD2Ay2" target="_blank" rel="sponsored noopener" data-cat="living" data-name="비상 보온 은박담요 20개입">
+          <span class="card-top">
+            <span class="emoji" aria-hidden="true">🛟</span>
+            <span class="info">
+              <span class="cat">생활꿀팁 · 보온포</span><br>
+              <span class="item-name">비상 보온 은박담요 20개입</span>
+            </span>
+          </span>
+          <span class="go">토스쇼핑에서 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="card" href="https://toss.shopping/_m/hRqEPZra" target="_blank" rel="sponsored noopener" data-cat="living" data-name="플레이클린 초강력 곰팡이제거제 500ml">
+          <span class="card-top">
+            <span class="emoji" aria-hidden="true">🧼</span>
+            <span class="info">
+              <span class="cat">생활꿀팁 · 청소</span><br>
+              <span class="item-name">플레이클린 초강력 곰팡이제거제 500ml</span>
+            </span>
+          </span>
+          <span class="go">토스쇼핑에서 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+
+        <a class="card" href="https://toss.shopping/_m/j16aEdQw" target="_blank" rel="sponsored noopener" data-cat="living" data-name="산과들에 윤서의달밤 30g×20봉">
+          <span class="card-top">
+            <span class="emoji" aria-hidden="true">🌰</span>
+            <span class="info">
+              <span class="cat">생활꿀팁 · 간식</span><br>
+              <span class="item-name">산과들에 윤서의달밤 30g×20봉</span>
+            </span>
+          </span>
+          <span class="go">토스쇼핑에서 보기 <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+
+      </div>
+
+      <div class="empty" id="empty" role="status">
+        찾는 상품이 없어요 🙈
+        <small>다른 검색어를 입력하거나 ‘전체’를 눌러 보세요.</small>
+      </div>
+    </section>
+
+    <!-- 필수 대가성 문구 (하단) -->
+    <div class="disclosure bottom" role="note">✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+
+    <footer class="foot">
+      <span class="logo-mini">노브레끼</span> · 생활꿀팁·절약 추천템 링크 허브<br>
+      상품 가격·배송·재고는 토스쇼핑 판매 페이지에서 확인해 주세요.
+    </footer>
+  </main>
+</div>
+
+<script>
+(function(){
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var bundleSection = document.getElementById('bundleSection');
+  var bundleItems = Array.prototype.slice.call(document.querySelectorAll('#bundle .item-row'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var allItems = bundleItems.concat(cards);
+  var empty = document.getElementById('empty');
+  var search = document.getElementById('search');
+  var clearBtn = document.getElementById('clearBtn');
+  var current = 'all';
+
+  function norm(s){
+    return (s || '').toLowerCase().replace(/\s+/g, '');
+  }
+  function apply(){
+    var q = norm(search.value.trim());
+    clearBtn.classList.toggle('show', search.value.length > 0);
+    var visible = 0;
+    var bundleVisible = 0;
+
+    allItems.forEach(function(el){
+      var catOk = (current === 'all' || el.getAttribute('data-cat') === current);
+      var qOk = (!q || norm(el.getAttribute('data-name')).indexOf(q) !== -1);
+      var show = catOk && qOk;
+      el.style.display = show ? '' : 'none';
+      if (show) {
+        visible++;
+        if (el.classList.contains('item-row')) bundleVisible++;
+      }
+    });
+    bundleSection.style.display = bundleVisible > 0 ? '' : 'none';
+    empty.classList.toggle('show', visible === 0);
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      current = tab.getAttribute('data-filter');
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed', t === tab ? 'true' : 'false'); });
+      apply();
+    });
+  });
+  search.addEventListener('input', apply);
+  clearBtn.addEventListener('click', function(){
+    search.value = '';
+    search.focus();
+    apply();
+  });
+  apply();
+})();
+</script>
+</body>
+</html>
