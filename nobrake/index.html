@@ -4,378 +4,210 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>노브레끼 | 생활꿀팁·절약 추천템</title>
-<meta name="description" content="노브레끼 영상에서 소개한 생활꿀팁·절약 추천템을 한눈에 모아 둔 무료 링크 허브입니다.">
-<meta name="theme-color" content="#FFD400">
+<meta name="description" content="노브레끼 영상에서 소개한 생활꿀팁·절약 추천템을 한눈에 모아 둔 링크 허브입니다.">
+<meta name="theme-color" content="#F4F6F9">
 <meta property="og:title" content="노브레끼 | 생활꿀팁·절약 추천템">
-<meta property="og:description" content="영상에서 소개한 알짜템을 한눈에 모아 뒀어요! 아래 버튼을 누르면 바로 이동합니다.">
+<meta property="og:description" content="영상에서 소개한 알짜템을 토스 특가와 쿠팡 가격으로 한눈에 비교해 보세요.">
 <meta property="og:type" content="website">
 <style>
   :root{
-    --cream:#FFF9E8;
-    --yellow:#FFD400;
-    --ink:#111111;
-    --white:#FFFFFF;
-    --muted:#5b5443;
-    --border:2.5px solid #111111;
-    --shadow:4px 4px 0 #111111;
+    --bg:#F4F6F9;
+    --card:#FFFFFF;
+    --ink:#191F28;
+    --ink-2:#4E5968;
+    --muted:#8B95A1;
+    --line:#E5E8EB;
+    --line-soft:rgba(15,23,42,0.06);
+    --toss:#3182F6;
+    --toss-dark:#1B64DA;
+    --toss-tint:#E8F3FF;
+    --coupang:#E53935;
+    --coupang-tint:#FDECEC;
+    --shadow:0 2px 12px rgba(15,23,42,0.05);
+    --radius:18px;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
   body{
     margin:0;
-    background:var(--cream);
+    background:var(--bg);
     color:var(--ink);
-    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
     line-height:1.5;
     word-break:keep-all;
+    -webkit-font-smoothing:antialiased;
   }
   a{color:inherit;text-decoration:none}
   button,input{font:inherit}
-  .wrap{max-width:760px;margin:0 auto;padding:0 16px 40px}
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px 48px}
 
-  /* ── 상단 헤더 ── */
-  .hero{
-    padding:22px 0 8px;
-    position:relative;
-  }
-  .brand-row{
-    display:flex;align-items:center;gap:10px;flex-wrap:wrap;
-  }
+  /* ── 헤더 ── */
+  .hero{padding:28px 0 6px}
+  .brand{display:flex;align-items:center;gap:12px}
   .logo{
-    display:inline-block;
-    background:var(--yellow);
-    border:var(--border);
-    box-shadow:var(--shadow);
-    border-radius:14px;
-    padding:4px 14px 2px;
-    font-size:clamp(30px,9vw,46px);
-    font-weight:900;
-    letter-spacing:-1.5px;
-    line-height:1.15;
-    transform:rotate(-1.5deg);
+    flex:0 0 auto;
+    width:46px;height:46px;border-radius:14px;
+    background:linear-gradient(135deg,#3182F6,#1B64DA);
+    color:#fff;font-weight:800;font-size:21px;
+    display:flex;align-items:center;justify-content:center;
+    letter-spacing:-.5px;
+    box-shadow:0 6px 16px rgba(49,130,246,.25);
   }
-  .logo-sub{
-    font-size:clamp(13px,3.4vw,16px);
-    font-weight:800;
-    background:var(--white);
-    border:var(--border);
-    border-radius:999px;
-    padding:4px 12px;
-    box-shadow:2px 2px 0 #111;
-    white-space:nowrap;
-  }
-  .lead{
-    margin:18px 0 0;
-    font-size:clamp(15px,4vw,18px);
-    font-weight:700;
-    line-height:1.6;
-  }
-  .lead .hl{
-    background:linear-gradient(transparent 58%, var(--yellow) 58%);
-    padding:0 2px;
-    font-weight:900;
-  }
+  .brand-name{margin:0;font-size:20px;font-weight:800;letter-spacing:-.4px;line-height:1.25}
+  .brand-sub{margin:2px 0 0;font-size:12.5px;font-weight:500;color:var(--muted)}
+  .lead{margin:16px 0 0;font-size:15px;color:var(--ink-2);line-height:1.6}
+  .lead strong{color:var(--ink);font-weight:700}
   .yt-btn{
     display:flex;align-items:center;justify-content:center;gap:8px;
-    margin-top:18px;
-    background:#FF3D3D;
-    color:#fff;
-    border:var(--border);
-    box-shadow:var(--shadow);
-    border-radius:14px;
-    padding:12px 16px;
-    font-weight:900;
-    font-size:clamp(15px,4vw,17px);
-    transition:transform .08s ease, box-shadow .08s ease;
+    margin-top:16px;height:46px;border-radius:12px;
+    background:#191F28;color:#fff;
+    font-weight:700;font-size:14.5px;letter-spacing:-.2px;
+    transition:background .15s ease;
   }
-  .yt-btn:active{transform:translate(4px,4px);box-shadow:0 0 0 #111}
-  .yt-btn .play{
-    display:inline-flex;align-items:center;justify-content:center;
-    width:24px;height:24px;border-radius:6px;background:#fff;color:#FF3D3D;
-    font-size:12px;flex:0 0 auto;
-  }
-
-  .tip{
-    margin-top:12px;
-    background:var(--white);
-    border:var(--border);
-    border-radius:12px;
-    box-shadow:3px 3px 0 #111;
-    padding:9px 12px;
-    font-size:13.5px;
-    font-weight:800;
-    line-height:1.45;
-  }
-  .tip .hl2{
-    background:linear-gradient(transparent 55%, #B9DCFF 55%);
-    font-weight:900;
-  }
+  .yt-btn:hover{background:#2B3441}
+  .yt-btn svg{width:15px;height:15px;flex:0 0 auto}
 
   /* ── 대가성 문구 ── */
   .disclosure{
-    margin-top:16px;
-    background:var(--yellow);
-    border:var(--border);
-    box-shadow:3px 3px 0 #111;
-    border-radius:10px;
-    padding:9px 12px;
-    font-size:12.5px;
-    font-weight:700;
-    line-height:1.45;
+    margin-top:14px;
+    background:#EEF4FF;
+    border-radius:12px;
+    padding:10px 12px;
+    font-size:12px;font-weight:500;
+    color:#5B6B85;line-height:1.5;
   }
-  .disclosure.bottom{
-    margin-top:28px;
-    background:var(--white);
-  }
+  .disclosure.bottom{background:#F2F4F6;color:#6B7684;margin-top:24px}
 
   /* ── 검색 + 필터 ── */
-  .controls{
-    position:sticky;top:0;z-index:10;
-    background:var(--cream);
-    padding:12px 0 10px;
-    margin-top:8px;
-  }
+  .controls{position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 0 8px}
   .search-box{
     display:flex;align-items:center;gap:8px;
-    background:var(--white);
-    border:var(--border);
-    border-radius:12px;
-    padding:0 12px;
-    box-shadow:2px 2px 0 #111;
+    background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:0 14px;height:48px;
+    box-shadow:0 2px 8px rgba(15,23,42,.04);
+    transition:border-color .15s ease, box-shadow .15s ease;
   }
-  .search-box span{font-size:17px;flex:0 0 auto}
+  .search-box:focus-within{border-color:var(--toss);box-shadow:0 0 0 3px rgba(49,130,246,.12)}
+  .search-box .ic-search{width:18px;height:18px;color:var(--muted);flex:0 0 auto}
   .search-box input{
-    width:100%;
+    flex:1 1 auto;width:100%;min-width:0;
     border:0;outline:0;background:transparent;
-    padding:11px 0;
-    font-size:16px;font-weight:600;
-    color:var(--ink);
+    font-size:15px;font-weight:500;color:var(--ink);padding:0;
   }
-  .search-box input::placeholder{color:#9a927e;font-weight:500}
+  .search-box input::placeholder{color:#9AA4B2;font-weight:400}
   .search-clear{
     border:0;background:transparent;cursor:pointer;
-    font-size:18px;line-height:1;color:#5b5443;
+    font-size:16px;line-height:1;color:var(--muted);
     padding:6px;display:none;flex:0 0 auto;
   }
   .search-clear.show{display:inline-block}
   .tabs{
-    display:flex;flex-wrap:wrap;gap:7px;
-    margin-top:10px;
-    padding:2px 2px 4px;
+    display:flex;gap:8px;
+    margin:10px -16px 0;padding:2px 16px 4px;
+    overflow-x:auto;-webkit-overflow-scrolling:touch;
+    scrollbar-width:none;
   }
+  .tabs::-webkit-scrollbar{display:none}
   .tab{
     flex:0 0 auto;
-    background:var(--white);
-    border:var(--border);
+    display:inline-flex;align-items:center;gap:4px;
+    height:36px;padding:0 14px;
     border-radius:999px;
-    padding:6px 11px;
-    font-size:13.5px;
-    font-weight:800;
-    cursor:pointer;
-    box-shadow:2px 2px 0 #111;
-    transition:background .1s ease, transform .08s ease, box-shadow .08s ease;
-    white-space:nowrap;
+    border:1px solid var(--line);
+    background:#fff;color:var(--ink-2);
+    font-size:13.5px;font-weight:600;
+    cursor:pointer;white-space:nowrap;
+    transition:background .15s ease,color .15s ease,border-color .15s ease;
   }
-  .tab .cnt{
-    display:inline-block;margin-left:4px;
-    font-size:11px;font-weight:900;
-    vertical-align:1px;
-    opacity:.65;
-  }
-  .tab[aria-pressed="true"]{
-    background:var(--yellow);
-    transform:translate(2px,2px);
-    box-shadow:0 0 0 #111;
-  }
+  .tab .cnt{font-size:12px;font-weight:600;opacity:.6}
+  .tab[aria-pressed="true"]{background:#191F28;border-color:#191F28;color:#fff}
+  .tab[aria-pressed="true"] .cnt{opacity:.75}
 
-  /* ── 섹션 제목 ── */
-  .section-head{
-    display:flex;align-items:center;gap:8px;flex-wrap:wrap;
-    margin:20px 0 12px;
-  }
-  .section-title{
-    display:inline-block;
-    background:var(--ink);
-    color:var(--yellow);
-    font-weight:900;
-    font-size:clamp(16px,4.4vw,20px);
-    letter-spacing:-.5px;
-    padding:5px 12px;
-    border-radius:8px;
-    transform:rotate(-1deg);
-  }
-  .new-flag{
-    display:inline-block;
-    background:#FF3D3D;color:#fff;
-    font-size:11px;font-weight:900;letter-spacing:.5px;
-    padding:3px 8px;border-radius:999px;
-    border:2px solid #111;
-    box-shadow:2px 2px 0 #111;
-  }
-  .section-note{
-    width:100%;
-    font-size:13px;font-weight:700;color:var(--muted);
-    margin:2px 0 0;
-  }
+  /* ── 섹션 ── */
+  .section-head{display:flex;align-items:center;gap:8px;margin:26px 0 12px}
+  .section-title{margin:0;font-size:18px;font-weight:800;letter-spacing:-.4px;color:var(--ink);line-height:1.35}
+  .section-badge{flex:0 0 auto;font-size:11px;font-weight:700;color:var(--toss);background:var(--toss-tint);padding:4px 8px;border-radius:999px;line-height:1}
 
-  /* ── 묶음 카드 (NEW TOP 5) ── */
-  .bundle{
-    background:var(--yellow);
-    border:var(--border);
-    box-shadow:var(--shadow);
-    border-radius:16px;
-    padding:12px;
-  }
-  .bundle .item-row{
-    display:flex;align-items:center;gap:10px;
-    background:var(--white);
-    border:var(--border);
-    border-radius:12px;
-    padding:10px;
-    margin-top:8px;
-  }
-  .bundle .item-row:first-child{margin-top:0}
-  .num{
-    flex:0 0 auto;
-    width:28px;height:28px;
-    display:flex;align-items:center;justify-content:center;
-    background:var(--yellow);
-    border:2px solid #111;
-    border-radius:8px;
-    font-weight:900;font-size:14px;
-  }
-  .bundle .item-row .info{flex:1 1 auto;min-width:0}
-  .bundle .item-row .cat{
-    display:none;
-  }
-  .item-name{
-    font-size:14.5px;
-    font-weight:800;
-    line-height:1.4;
-    letter-spacing:-.2px;
-  }
-  .go{
-    flex:0 0 auto;
-    display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;
-    background:var(--yellow);
-    border:var(--border);
-    box-shadow:2px 2px 0 #111;
-    border-radius:10px;
-    padding:6px 9px;
-    font-size:13px;font-weight:900;
-    white-space:nowrap;
-    transition:transform .08s ease, box-shadow .08s ease;
-  }
-  .go:active{transform:translate(2px,2px);box-shadow:0 0 0 #111}
-  .go .arrow{display:inline-block}
-  .go .badge{
-    display:inline-block;
-    background:#3182F6;color:#fff;
-    border:1.5px solid #111;
-    border-radius:999px;
-    padding:1px 7px;
-    font-size:10.5px;font-weight:900;letter-spacing:-.2px;
-    line-height:1.4;
-  }
-  .go .txt{font-size:12.5px;font-weight:900;line-height:1.3}
-  .go.coupang{background:#FFB84D}
-  .go.coupang .badge{background:#E52528;color:#fff}
-
-  /* ── 쿠팡 파트너스 전용 섹션 ── */
-  .section-title.coupang{background:#E52528;color:#fff}
-  .new-flag.coupang-flag{background:#FF6B00}
-  .coupang-box{
-    background:#FFF1E3;
-    border:var(--border);
-    box-shadow:var(--shadow);
-    border-radius:16px;
-    padding:12px;
-  }
-  .coupang-box .disclosure{margin-top:0;background:#FFE0CC}
-  .coupang-box .disclosure.bottom{margin-top:12px;background:var(--white)}
-  .coupang-box .grid{margin-top:12px}
-  .card .price{display:block;margin-top:3px;font-size:12px;font-weight:800;color:#C8371E}
-
-  /* ── 일반 카드 그리드 ── */
-  .grid{
-    display:grid;
-    grid-template-columns:1fr;
-    gap:12px;
-    margin-top:12px;
-  }
+  /* ── 카드 ── */
+  .grid{display:grid;grid-template-columns:1fr;gap:12px}
   .card{
-    background:var(--white);
-    border:var(--border);
+    display:flex;flex-direction:column;gap:12px;
+    background:var(--card);
+    border:1px solid var(--line-soft);
+    border-radius:var(--radius);
     box-shadow:var(--shadow);
-    border-radius:14px;
-    padding:13px 13px 12px;
-    display:flex;flex-direction:column;gap:10px;
+    padding:14px;
+    transition:box-shadow .15s ease, transform .15s ease;
   }
-  .card-top{
-    display:flex;align-items:flex-start;gap:10px;
-  }
-  .emoji{
-    flex:0 0 auto;
-    width:42px;height:42px;
+  .card:hover{box-shadow:0 6px 20px rgba(15,23,42,.08);transform:translateY(-1px)}
+  .card-top{display:flex;align-items:flex-start;gap:12px}
+  .thumb{
+    flex:0 0 auto;width:68px;height:68px;
+    border-radius:12px;overflow:hidden;
+    background:#F2F4F6;
+    border:1px solid var(--line-soft);
     display:flex;align-items:center;justify-content:center;
-    background:var(--cream);
-    border:2px solid #111;
-    border-radius:10px;
-    font-size:22px;
-    line-height:1;
+    color:#5B6B85;
   }
-  .card .info{flex:1 1 auto;min-width:0}
-  .cat{
-    display:inline-block;
-    font-size:11px;font-weight:800;
-    background:var(--cream);
-    border:1.5px solid #111;
-    border-radius:999px;
-    padding:1px 8px;
-    margin-bottom:4px;
-    color:#3a3528;
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .thumb svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .card .info{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:4px}
+  .meta-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .rank{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:18px;height:18px;border-radius:6px;
+    background:#191F28;color:#fff;
+    font-size:11px;font-weight:700;line-height:1;
   }
-  .card .item-name{font-size:15.5px}
-  .card .go{align-self:flex-end;padding:6px 11px}
-  .card .go .txt{font-size:13.5px}
+  .cat{font-size:12px;font-weight:500;color:var(--muted)}
+  .badge{display:inline-block;font-size:11px;font-weight:700;line-height:1;padding:4px 8px;border-radius:999px;white-space:nowrap}
+  .badge.toss{background:var(--toss-tint);color:var(--toss)}
+  .badge.coupang{background:var(--coupang-tint);color:var(--coupang)}
+  .item-name{font-size:15px;font-weight:600;line-height:1.4;letter-spacing:-.2px;color:var(--ink)}
+  .price{font-size:12.5px;font-weight:600;color:var(--coupang)}
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:4px;
+    height:44px;border-radius:12px;
+    font-size:14px;font-weight:700;letter-spacing:-.2px;
+    transition:background .15s ease;
+  }
+  .cta.toss{background:var(--toss);color:#fff}
+  .cta.toss:hover{background:var(--toss-dark)}
+  .cta.coupang{background:var(--coupang);color:#fff}
+  .cta.coupang:hover{background:#C62828}
+  .cta .arrow{margin-left:2px}
+
+  /* ── 쿠팡 파트너스 섹션 ── */
+  .coupang-box{
+    background:#FFF7F7;
+    border:1px solid #FBE4E4;
+    border-radius:20px;
+    padding:12px;
+  }
+  .coupang-box .disclosure{margin-top:0;background:#fff;color:#8A6262}
+  .coupang-box .disclosure.bottom{margin-top:12px;background:#fff}
+  .coupang-box .grid{margin-top:12px}
 
   /* ── 빈 결과 ── */
   .empty{
-    display:none;
-    text-align:center;
-    background:var(--white);
-    border:var(--border);
-    border-radius:14px;
-    padding:28px 16px;
-    margin-top:12px;
-    font-weight:800;
-    font-size:15px;
+    display:none;text-align:center;
+    background:#fff;border:1px solid var(--line-soft);
+    border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:32px 16px;margin-top:18px;
+    font-size:15px;font-weight:600;color:var(--ink-2);
   }
   .empty.show{display:block}
-  .empty small{display:block;margin-top:6px;font-size:13px;font-weight:600;color:var(--muted)}
+  .empty small{display:block;margin-top:6px;font-size:13px;font-weight:400;color:var(--muted)}
 
-  footer.foot{
-    margin-top:18px;
-    text-align:center;
-    font-size:12px;
-    font-weight:700;
-    color:var(--muted);
-    line-height:1.7;
-  }
-  footer.foot .logo-mini{
-    display:inline-block;
-    background:var(--yellow);
-    border:2px solid #111;
-    border-radius:6px;
-    padding:1px 7px;
-    color:#111;
-    font-weight:900;
-    font-size:13px;
-  }
+  /* ── 푸터 ── */
+  .foot{margin-top:28px;text-align:center;font-size:12px;color:var(--muted);line-height:1.7}
+  .foot .foot-brand{font-weight:700;color:var(--ink-2)}
+  .credits{margin-top:8px;font-size:11px;color:#9AA4B2;line-height:1.6}
 
   @media (min-width:560px){
+    .wrap{padding:0 20px 56px}
     .grid{grid-template-columns:1fr 1fr}
-    .wrap{padding:0 20px 48px}
+    .tabs{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}
   }
   @media (prefers-reduced-motion:reduce){
     *{transition:none !important}
@@ -383,21 +215,43 @@
 </style>
 </head>
 <body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="ic-rod" viewBox="0 0 24 24"><path d="M5 19L19 5"/><path d="M19 5c.4 3.4-.4 6.2-2.2 8.2"/><path d="M16.8 13.2a1.8 1.8 0 1 1-1.8 1.8"/></symbol>
+  <symbol id="ic-fish" viewBox="0 0 24 24"><path d="M4 12c2.1-3 4.9-4.5 7.8-4.5 3.6 0 6.3 2 7.7 4.5-1.4 2.5-4.1 4.5-7.7 4.5C9 16.5 6.1 15 4 12z"/><path d="M19.4 12l2.6-2.5v5z"/></symbol>
+  <symbol id="ic-chair" viewBox="0 0 24 24"><path d="M8 4v9h8V4"/><path d="M5 13h14"/><path d="M7 13l-1 7"/><path d="M17 13l1 7"/><path d="M9 13l-1 7"/><path d="M15 13l1 7"/></symbol>
+  <symbol id="ic-glove" viewBox="0 0 24 24"><path d="M7 12V7a1.6 1.6 0 0 1 3.2 0v3"/><path d="M10.2 10V5.5a1.6 1.6 0 0 1 3.2 0V10"/><path d="M13.4 10V7a1.5 1.5 0 0 1 3 0v6.5c0 3.6-2.4 6-5.7 6S7 17 7 13.5V12"/><path d="M7 12l-1.7-1.5a1.5 1.5 0 0 0-2 2.3L7 16"/></symbol>
+  <symbol id="ic-flame" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 1.5.8 2.5 2 2.5 0-3 1-5.5 1-8z"/></symbol>
+  <symbol id="ic-plug" viewBox="0 0 24 24"><path d="M9 3v4"/><path d="M15 3v4"/><path d="M6 7h12v3a6 6 0 0 1-12 0z"/><path d="M12 16v5"/></symbol>
+  <symbol id="ic-bolt" viewBox="0 0 24 24"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></symbol>
+  <symbol id="ic-window" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16"/><path d="M4 12h16"/></symbol>
+  <symbol id="ic-door" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="1.5"/><path d="M14.5 12h.5"/></symbol>
+  <symbol id="ic-mist" viewBox="0 0 24 24"><path d="M7 5c-1.4 1.4 1.4 2.8 0 4.2"/><path d="M11 4.5c-1.4 1.4 1.4 2.8 0 4.2"/><path d="M15 5c-1.4 1.4 1.4 2.8 0 4.2"/><path d="M5 13h14v5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="ic-drop" viewBox="0 0 24 24"><path d="M12 3.5c3.2 4.2 6 7.3 6 11a6 6 0 0 1-12 0c0-3.7 2.8-6.8 6-11z"/></symbol>
+  <symbol id="ic-blanket" viewBox="0 0 24 24"><path d="M4 8c2.5-1.5 5-1.5 8 0s5.5 1.5 8 0v8c-2.5 1.5-5 1.5-8 0s-5.5-1.5-8 0z"/><path d="M4 12c2.5-1.5 5-1.5 8 0s5.5 1.5 8 0"/></symbol>
+  <symbol id="ic-spray" viewBox="0 0 24 24"><path d="M8 9h7v10a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2z"/><path d="M10 9V5h4v4"/><path d="M14 5h3"/><path d="M17 5l3-1.5"/><path d="M18.5 7.5l3 .8"/></symbol>
+  <symbol id="ic-tube" viewBox="0 0 24 24"><path d="M8 3h8l1 4H7z"/><path d="M7 7h10v11a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2z"/><path d="M7 15h10"/></symbol>
+  <symbol id="ic-bottle" viewBox="0 0 24 24"><path d="M10 3h4v3l2 2.5V19a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8.5L10 6z"/><path d="M8 12h8"/></symbol>
+  <symbol id="ic-moon" viewBox="0 0 24 24"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5 7.5 7.5 0 1 0 19 14.5z"/></symbol>
+  <symbol id="ic-tape" viewBox="0 0 24 24"><circle cx="11" cy="12" r="7"/><circle cx="11" cy="12" r="3"/><path d="M18 12h3"/></symbol>
+</svg>
+
 <div class="wrap">
 
-  <!-- 상단 헤더 -->
+  <!-- 헤더 -->
   <header class="hero">
-    <div class="brand-row">
-      <div class="logo">노브레끼</div>
-      <div class="logo-sub">생활꿀팁·절약 추천템</div>
+    <div class="brand">
+      <div class="logo" aria-hidden="true">노</div>
+      <div>
+        <h1 class="brand-name">노브레끼</h1>
+        <p class="brand-sub">생활꿀팁 · 절약 추천템</p>
+      </div>
     </div>
-    <p class="lead">영상에서 소개한 <span class="hl">알짜템</span>을 한눈에 모아 뒀어요!<br>아래 버튼을 누르면 <span class="hl">토스 특가·쿠팡 가격</span>을 바로 확인할 수 있어요.</p>
-    <div class="tip">💡 구매 전 <span class="hl2">토스 특가·쿠팡 가격 한눈에 비교</span>해 보세요!</div>
+    <p class="lead">영상에서 소개한 <strong>알짜템</strong>을 한눈에 모아 뒀어요.<br>토스 특가와 쿠팡 가격을 바로 확인해 보세요.</p>
     <a class="yt-btn" href="https://www.youtube.com/@Nobrake.no1?sub_confirmation=1" target="_blank" rel="noopener">
-      <span class="play" aria-hidden="true">▶</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
       노브레끼 유튜브 구독하기
     </a>
-
     <!-- 필수 대가성 문구 (상단) -->
     <div class="disclosure" role="note">✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
   </header>
@@ -405,7 +259,7 @@
   <!-- 검색 + 카테고리 필터 -->
   <div class="controls">
     <div class="search-box">
-      <span aria-hidden="true">🔍</span>
+      <svg class="ic-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <input id="search" type="search" inputmode="search" autocomplete="off" placeholder="상품 이름으로 찾기 (예: 가습기, 만두)" aria-label="상품 검색">
       <button id="clearBtn" class="search-clear" type="button" aria-label="검색어 지우기">✕</button>
     </div>
@@ -414,6 +268,7 @@
       <button class="tab" type="button" data-filter="food" aria-pressed="false">식비·장보기 <span class="cnt">5</span></button>
       <button class="tab" type="button" data-filter="winter" aria-pressed="false">겨울축제 <span class="cnt">6</span></button>
       <button class="tab" type="button" data-filter="living" aria-pressed="false">생활꿀팁 <span class="cnt">17</span></button>
+      <button class="tab" type="button" data-filter="coupang" aria-pressed="false">쿠팡 비교 <span class="cnt">7</span></button>
     </div>
   </div>
 
@@ -421,35 +276,66 @@
     <!-- 🔥 NEW · 식비 절반 쟁여템 TOP 5 -->
     <section id="bundleSection" aria-labelledby="bundleTitle">
       <div class="section-head">
-        <span class="new-flag">🔥 NEW · 1/1 공개</span>
         <h2 id="bundleTitle" class="section-title">식비 절반 쟁여템 TOP 5</h2>
+        <span class="section-badge">NEW</span>
       </div>
-      <div class="bundle" id="bundle">
-        <a class="item-row" href="https://toss.shopping/_m/thOlC2P8" target="_blank" rel="sponsored noopener" data-cat="food" data-name="허만두 잎새만두 알찬고기 1.4kg + 알찬김치 1.4kg 세트">
-          <span class="num">1</span>
-          <span class="info"><span class="cat">식비·장보기</span><br><span class="item-name">허만두 잎새만두 알찬고기 1.4kg + 알찬김치 1.4kg 세트</span></span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+      <div class="grid" id="bundle">
+
+        <a class="card" href="https://toss.shopping/_m/thOlC2P8" target="_blank" rel="sponsored noopener" data-cat="food" data-name="허만두 잎새만두 알찬고기 1.4kg + 알찬김치 1.4kg 세트">
+          <span class="card-top">
+            <span class="thumb"><img src="img/food-mandu.webp" width="68" height="68" alt=""></span>
+            <span class="info">
+              <span class="meta-row"><span class="rank">1</span><span class="cat">식비·장보기</span><span class="badge toss">토스 특가</span></span>
+              <span class="item-name">허만두 잎새만두 알찬고기 1.4kg + 알찬김치 1.4kg 세트</span>
+            </span>
+          </span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
-        <a class="item-row" href="https://toss.shopping/_m/1dZiaREm" target="_blank" rel="sponsored noopener" data-cat="food" data-name="천일 김치볶음밥 대용량 3kg">
-          <span class="num">2</span>
-          <span class="info"><span class="cat">식비·장보기</span><br><span class="item-name">천일 김치볶음밥 대용량 3kg</span></span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+
+        <a class="card" href="https://toss.shopping/_m/1dZiaREm" target="_blank" rel="sponsored noopener" data-cat="food" data-name="천일 김치볶음밥 대용량 3kg">
+          <span class="card-top">
+            <span class="thumb"><img src="img/food-friedrice.webp" width="68" height="68" alt=""></span>
+            <span class="info">
+              <span class="meta-row"><span class="rank">2</span><span class="cat">식비·장보기</span><span class="badge toss">토스 특가</span></span>
+              <span class="item-name">천일 김치볶음밥 대용량 3kg</span>
+            </span>
+          </span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
-        <a class="item-row" href="https://toss.shopping/_m/3wCUoCak" target="_blank" rel="sponsored noopener" data-cat="food" data-name="프리본 국내산 꼭지 제거 다진마늘 큐브 155g×3">
-          <span class="num">3</span>
-          <span class="info"><span class="cat">식비·장보기</span><br><span class="item-name">프리본 국내산 꼭지 제거 다진마늘 큐브 155g×3</span></span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+
+        <a class="card" href="https://toss.shopping/_m/3wCUoCak" target="_blank" rel="sponsored noopener" data-cat="food" data-name="프리본 국내산 꼭지 제거 다진마늘 큐브 155g×3">
+          <span class="card-top">
+            <span class="thumb"><img src="img/food-garlic.webp" width="68" height="68" alt=""></span>
+            <span class="info">
+              <span class="meta-row"><span class="rank">3</span><span class="cat">식비·장보기</span><span class="badge toss">토스 특가</span></span>
+              <span class="item-name">프리본 국내산 꼭지 제거 다진마늘 큐브 155g×3</span>
+            </span>
+          </span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
-        <a class="item-row" href="https://toss.shopping/_m/btI5aUWi" target="_blank" rel="sponsored noopener" data-cat="food" data-name="밥클럽 아침밥 210g×36개">
-          <span class="num">4</span>
-          <span class="info"><span class="cat">식비·장보기</span><br><span class="item-name">밥클럽 아침밥 210g×36개</span></span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+
+        <a class="card" href="https://toss.shopping/_m/btI5aUWi" target="_blank" rel="sponsored noopener" data-cat="food" data-name="밥클럽 아침밥 210g×36개">
+          <span class="card-top">
+            <span class="thumb"><img src="img/food-instantrice.webp" width="68" height="68" alt=""></span>
+            <span class="info">
+              <span class="meta-row"><span class="rank">4</span><span class="cat">식비·장보기</span><span class="badge toss">토스 특가</span></span>
+              <span class="item-name">밥클럽 아침밥 210g×36개</span>
+            </span>
+          </span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
-        <a class="item-row" href="https://toss.shopping/_m/52wkKXWn" target="_blank" rel="sponsored noopener" data-cat="food" data-name="사조참치 살코기 100g×4 + 마일드 100g×4 세트">
-          <span class="num">5</span>
-          <span class="info"><span class="cat">식비·장보기</span><br><span class="item-name">사조참치 살코기 100g×4 + 마일드 100g×4 세트</span></span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+
+        <a class="card" href="https://toss.shopping/_m/52wkKXWn" target="_blank" rel="sponsored noopener" data-cat="food" data-name="사조참치 살코기 100g×4 + 마일드 100g×4 세트">
+          <span class="card-top">
+            <span class="thumb"><img src="img/food-tuna.webp" width="68" height="68" alt=""></span>
+            <span class="info">
+              <span class="meta-row"><span class="rank">5</span><span class="cat">식비·장보기</span><span class="badge toss">토스 특가</span></span>
+              <span class="item-name">사조참치 살코기 100g×4 + 마일드 100g×4 세트</span>
+            </span>
+          </span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
+
       </div>
     </section>
 
@@ -460,297 +346,295 @@
       </div>
       <div class="grid" id="grid">
 
-        <!-- 🎣 겨울축제 -->
+        <!-- 겨울축제 -->
         <a class="card" href="https://toss.shopping/_m/tySyIp4s" target="_blank" rel="sponsored noopener" data-cat="winter" data-name="릴 낚시대 얼음 산천어 웜 송어 채비 빙어 견지대">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🎣</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-rod"/></svg></span>
             <span class="info">
-              <span class="cat">겨울축제 · 곧 오픈</span><br>
+              <span class="meta-row"><span class="cat">겨울축제 · 낚시대</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">릴 낚시대 얼음 산천어 웜 송어 채비 빙어 견지대</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/FNRvWCRc" target="_blank" rel="sponsored noopener" data-cat="winter" data-name="브리즈문 파우치형 접이식 휴대용 캠핑 의자 BM118 탄베이지 중형 1개">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🏕️</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-chair"/></svg></span>
             <span class="info">
-              <span class="cat">겨울축제 · 캠핑 의자</span><br>
+              <span class="meta-row"><span class="cat">겨울축제 · 캠핑 의자</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">브리즈문 파우치형 접이식 휴대용 캠핑 의자 BM118, 탄베이지, 중형, 1개</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/HkrJL9bD" target="_blank" rel="sponsored noopener" data-cat="winter" data-name="남녀공용 방한 터치 장갑 블랙 L 1개">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🧤</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-glove"/></svg></span>
             <span class="info">
-              <span class="cat">겨울축제 · 방한 장갑</span><br>
+              <span class="meta-row"><span class="cat">겨울축제 · 방한 장갑</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">남녀공용 방한 터치 장갑, 블랙, L, 1개</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/FvwXd6Tc" target="_blank" rel="sponsored noopener" data-cat="winter" data-name="쟈니베어 군인 핫팩 특대형 180g 30개">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🔥</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-flame"/></svg></span>
             <span class="info">
-              <span class="cat">겨울축제 · 핫팩</span><br>
+              <span class="meta-row"><span class="cat">겨울축제 · 핫팩</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">쟈니베어 군인 핫팩, 특대형, 180g, 30개</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/nRVqqIej" target="_blank" rel="sponsored noopener" data-cat="winter" data-name="YOUNG FISHING 낚시대 기본패키지 풀 세트 입문용 보급형">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🎣</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-rod"/></svg></span>
             <span class="info">
-              <span class="cat">겨울축제 · 낚시대</span><br>
+              <span class="meta-row"><span class="cat">겨울축제 · 낚시대</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">YOUNG FISHING 낚시대 기본패키지 풀 세트 (입문용·보급형)</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/PpCSgbXr" target="_blank" rel="sponsored noopener" data-cat="winter" data-name="금호조침 물따라 빙글돌고 6본 카드채비 KS-251 9호 1개">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🐟</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-fish"/></svg></span>
             <span class="info">
-              <span class="cat">겨울축제 · 빙어 채비</span><br>
+              <span class="meta-row"><span class="cat">겨울축제 · 빙어 채비</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">금호조침 물따라 빙글돌고 6본 카드채비 KS-251, 9호, 1개</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
-        <!-- ⚡ 생활·절약템 -->
+        <!-- 생활꿀팁 -->
         <a class="card" href="https://toss.shopping/_m/JWN8CmDl" target="_blank" rel="sponsored noopener" data-cat="living" data-name="실리콘 스퀴지 밀대 DD-12803 2단 롱 대형 49x95cm 1개">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🚿</span>
+            <span class="thumb"><img src="img/squeegee.webp" width="68" height="68" alt=""></span>
             <span class="info">
-              <span class="cat">생활꿀팁 · 욕실 스퀴지</span><br>
+              <span class="meta-row"><span class="cat">생활꿀팁 · 욕실 스퀴지</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">실리콘 스퀴지 밀대, DD-12803, 2단, 롱, 대형, 49x95cm, 1개</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/VwbNo0Fb" target="_blank" rel="sponsored noopener" data-cat="living" data-name="스윗홈 개별 절전 과부하차단 컬러 슬림 납작 멀티탭 콘센트 4구 안전커버 핑크 1.5m 1개">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🔌</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-plug"/></svg></span>
             <span class="info">
-              <span class="cat">생활꿀팁 · 전기세 절약</span><br>
+              <span class="meta-row"><span class="cat">생활꿀팁 · 전기세 절약</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">스윗홈 개별 절전 과부하차단 컬러 슬림 납작 멀티탭 콘센트 4구, 안전커버, 핑크, 1.5m, 1개</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/fWBdpy5t" target="_blank" rel="sponsored noopener" data-cat="living" data-name="창문 단열 뽁뽁이 에어캡 물부착 3중 무지 1m x 5m 1개">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🪟</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-window"/></svg></span>
             <span class="info">
-              <span class="cat">생활꿀팁 · 결로·곰팡이</span><br>
+              <span class="meta-row"><span class="cat">생활꿀팁 · 결로·곰팡이</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">창문 단열 뽁뽁이 에어캡, 물부착, 3중, 무지, 1m x 5m, 1개</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/bacYlsKq" target="_blank" rel="sponsored noopener" data-cat="living" data-name="아이온 IOT 스마트 플러그 EP2 2개">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🔌</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-bolt"/></svg></span>
             <span class="info">
-              <span class="cat">생활꿀팁 · 스마트 플러그</span><br>
+              <span class="meta-row"><span class="cat">생활꿀팁 · 스마트 플러그</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">아이온 IOT 스마트 플러그, EP2, 2개</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/nDnP5rOc" target="_blank" rel="sponsored noopener" data-cat="living" data-name="스마텍 고속 무선 미니 맥세이프 보조배터리 10000mAh">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🔋</span>
+            <span class="thumb"><img src="img/powerbank-toss.webp" width="68" height="68" alt=""></span>
             <span class="info">
-              <span class="cat">생활꿀팁 · 배터리</span><br>
+              <span class="meta-row"><span class="cat">생활꿀팁 · 보조배터리</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">스마텍 고속 무선 미니 맥세이프 보조배터리 10000mAh</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/ZbxkmMvb" target="_blank" rel="sponsored noopener" data-cat="living" data-name="현관문 엠보싱 방풍 비닐커튼 100×220cm">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🚪</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-door"/></svg></span>
             <span class="info">
-              <span class="cat">생활꿀팁 · 난방비</span><br>
+              <span class="meta-row"><span class="cat">생활꿀팁 · 난방비</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">현관문 엠보싱 방풍 비닐커튼 100×220cm</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/HZBnJfj1" target="_blank" rel="sponsored noopener" data-cat="living" data-name="한경희 저소음 무드등 초음파 가습기 4L">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">💨</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-mist"/></svg></span>
             <span class="info">
-              <span class="cat">생활꿀팁 · 가습기</span><br>
+              <span class="meta-row"><span class="cat">생활꿀팁 · 가습기</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">한경희 저소음 무드등 초음파 가습기 4L</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/n4OD2Ay2" target="_blank" rel="sponsored noopener" data-cat="living" data-name="비상 보온 은박담요 20개입">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🛟</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-blanket"/></svg></span>
             <span class="info">
-              <span class="cat">생활꿀팁 · 보온포</span><br>
+              <span class="meta-row"><span class="cat">생활꿀팁 · 보온포</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">비상 보온 은박담요 20개입</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/hRqEPZra" target="_blank" rel="sponsored noopener" data-cat="living" data-name="플레이클린 초강력 곰팡이제거제 500ml">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🧼</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-spray"/></svg></span>
             <span class="info">
-              <span class="cat">생활꿀팁 · 청소</span><br>
+              <span class="meta-row"><span class="cat">생활꿀팁 · 청소</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">플레이클린 초강력 곰팡이제거제 500ml</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
         <a class="card" href="https://toss.shopping/_m/j16aEdQw" target="_blank" rel="sponsored noopener" data-cat="living" data-name="산과들에 윤서의달밤 30g×20봉">
           <span class="card-top">
-            <span class="emoji" aria-hidden="true">🌰</span>
+            <span class="thumb"><svg aria-hidden="true"><use href="#ic-moon"/></svg></span>
             <span class="info">
-              <span class="cat">생활꿀팁 · 간식</span><br>
+              <span class="meta-row"><span class="cat">생활꿀팁 · 간식</span><span class="badge toss">토스 특가</span></span>
               <span class="item-name">산과들에 윤서의달밤 30g×20봉</span>
             </span>
           </span>
-          <span class="go"><span class="badge">⚡ 토스 특가</span><span class="txt">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </a>
 
-      </div>
-
-      <div class="empty" id="empty" role="status">
-        찾는 상품이 없어요 🙈
-        <small>다른 검색어를 입력하거나 ‘전체’를 눌러 보세요.</small>
       </div>
     </section>
 
     <!-- 🛒 쿠팡 파트너스 추천템 -->
     <section id="coupangSection" aria-labelledby="coupangTitle">
       <div class="section-head">
-        <span class="new-flag coupang-flag">🛒 쿠팡 파트너스</span>
-        <h2 id="coupangTitle" class="section-title coupang">🛒 쿠팡 파트너스 추천템 (로켓배송·비교)</h2>
+        <h2 id="coupangTitle" class="section-title">🛒 쿠팡 파트너스 추천템 (로켓배송·비교)</h2>
       </div>
       <div class="coupang-box">
         <!-- 필수 대가성 문구 (쿠팡 상단) -->
         <div class="disclosure coupang" role="note">✱ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
         <div class="grid" id="coupangGrid">
 
-          <a class="card coupang" href="https://link.coupang.com/a/jS5HMHxe0a" target="_blank" rel="sponsored noopener" data-cat="living" data-name="일레드 PURESUM 대용량 가열식 가습기 화이트">
+          <a class="card coupang" href="https://link.coupang.com/a/jS5HMHxe0a" target="_blank" rel="sponsored noopener" data-cat="living" data-source="coupang" data-name="일레드 PURESUM 대용량 가열식 가습기 화이트">
             <span class="card-top">
-              <span class="emoji" aria-hidden="true">♨️</span>
+              <span class="thumb"><svg aria-hidden="true"><use href="#ic-mist"/></svg></span>
               <span class="info">
-                <span class="cat">쿠팡 · 가습기</span><br>
+                <span class="meta-row"><span class="cat">가습기</span><span class="badge coupang">쿠팡 로켓</span></span>
                 <span class="item-name">일레드 PURESUM 대용량 가열식 가습기, 화이트</span>
                 <span class="price">참고 79,900원</span>
               </span>
             </span>
-            <span class="go coupang"><span class="badge">🚀 쿠팡</span><span class="txt">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+            <span class="cta coupang">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
           </a>
 
-          <a class="card coupang" href="https://link.coupang.com/a/jS5R72LD7Q" target="_blank" rel="sponsored noopener" data-cat="living" data-name="자연기화식 가습기 기화식">
+          <a class="card coupang" href="https://link.coupang.com/a/jS5R72LD7Q" target="_blank" rel="sponsored noopener" data-cat="living" data-source="coupang" data-name="자연기화식 가습기 기화식">
             <span class="card-top">
-              <span class="emoji" aria-hidden="true">💧</span>
+              <span class="thumb"><svg aria-hidden="true"><use href="#ic-drop"/></svg></span>
               <span class="info">
-                <span class="cat">쿠팡 · 가습기</span><br>
+                <span class="meta-row"><span class="cat">가습기</span><span class="badge coupang">쿠팡 로켓</span></span>
                 <span class="item-name">자연기화식 가습기 (기화식)</span>
               </span>
             </span>
-            <span class="go coupang"><span class="badge">🚀 쿠팡</span><span class="txt">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+            <span class="cta coupang">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
           </a>
 
-          <a class="card coupang" href="https://link.coupang.com/a/jS6rIMQzsW" target="_blank" rel="sponsored noopener" data-cat="living" data-name="[1+1] 두꺼운 창문 결로방지 물흡수 테이프">
+          <a class="card coupang" href="https://link.coupang.com/a/jS6rIMQzsW" target="_blank" rel="sponsored noopener" data-cat="living" data-source="coupang" data-name="[1+1] 두꺼운 창문 결로방지 물흡수 테이프">
             <span class="card-top">
-              <span class="emoji" aria-hidden="true">🪟</span>
+              <span class="thumb"><svg aria-hidden="true"><use href="#ic-tape"/></svg></span>
               <span class="info">
-                <span class="cat">쿠팡 · 결로·곰팡이</span><br>
+                <span class="meta-row"><span class="cat">결로·곰팡이</span><span class="badge coupang">쿠팡 로켓</span></span>
                 <span class="item-name">[1+1] 두꺼운 창문 결로방지 물흡수 테이프</span>
                 <span class="price">참고 14,500원</span>
               </span>
             </span>
-            <span class="go coupang"><span class="badge">🚀 쿠팡</span><span class="txt">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+            <span class="cta coupang">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
           </a>
 
-          <a class="card coupang" href="https://link.coupang.com/a/jS6xt99fFI" target="_blank" rel="sponsored noopener" data-cat="living" data-name="실리콘 곰팡이 제거 젤">
+          <a class="card coupang" href="https://link.coupang.com/a/jS6xt99fFI" target="_blank" rel="sponsored noopener" data-cat="living" data-source="coupang" data-name="실리콘 곰팡이 제거 젤">
             <span class="card-top">
-              <span class="emoji" aria-hidden="true">🧴</span>
+              <span class="thumb"><svg aria-hidden="true"><use href="#ic-tube"/></svg></span>
               <span class="info">
-                <span class="cat">쿠팡 · 결로·곰팡이</span><br>
+                <span class="meta-row"><span class="cat">결로·곰팡이</span><span class="badge coupang">쿠팡 로켓</span></span>
                 <span class="item-name">실리콘 곰팡이 제거 젤</span>
               </span>
             </span>
-            <span class="go coupang"><span class="badge">🚀 쿠팡</span><span class="txt">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+            <span class="cta coupang">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
           </a>
 
-          <a class="card coupang" href="https://link.coupang.com/a/jS6GOVmlYO" target="_blank" rel="sponsored noopener" data-cat="living" data-name="더블유제약 소독용 에탄올 1L 로켓배송">
+          <a class="card coupang" href="https://link.coupang.com/a/jS6GOVmlYO" target="_blank" rel="sponsored noopener" data-cat="living" data-source="coupang" data-name="더블유제약 소독용 에탄올 1L 로켓배송">
             <span class="card-top">
-              <span class="emoji" aria-hidden="true">🧪</span>
+              <span class="thumb"><svg aria-hidden="true"><use href="#ic-bottle"/></svg></span>
               <span class="info">
-                <span class="cat">쿠팡 · 결로·곰팡이</span><br>
+                <span class="meta-row"><span class="cat">결로·곰팡이</span><span class="badge coupang">쿠팡 로켓</span></span>
                 <span class="item-name">더블유제약 소독용 에탄올 1L (로켓배송)</span>
                 <span class="price">참고 4,100원</span>
               </span>
             </span>
-            <span class="go coupang"><span class="badge">🚀 쿠팡</span><span class="txt">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+            <span class="cta coupang">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
           </a>
 
-          <a class="card coupang" href="https://link.coupang.com/a/jTekzkrT08" target="_blank" rel="sponsored noopener" data-cat="living" data-name="20,000mAh 기내용 보조배터리 74Wh 100Wh 이하 안전 규격">
+          <a class="card coupang" href="https://link.coupang.com/a/jTekzkrT08" target="_blank" rel="sponsored noopener" data-cat="living" data-source="coupang" data-name="20,000mAh 기내용 보조배터리 74Wh 100Wh 이하 안전 규격">
             <span class="card-top">
-              <span class="emoji" aria-hidden="true">🔋</span>
+              <span class="thumb"><img src="img/powerbank-coupang.webp" width="68" height="68" alt=""></span>
               <span class="info">
-                <span class="cat">쿠팡 · 보조배터리</span><br>
+                <span class="meta-row"><span class="cat">보조배터리</span><span class="badge coupang">쿠팡 로켓</span></span>
                 <span class="item-name">20,000mAh 기내용 보조배터리 (74Wh · 100Wh 이하 안전 규격)</span>
               </span>
             </span>
-            <span class="go coupang"><span class="badge">🚀 쿠팡</span><span class="txt">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+            <span class="cta coupang">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
           </a>
 
-          <a class="card coupang" href="https://link.coupang.com/a/jS9tbKaL6a" target="_blank" rel="sponsored noopener" data-cat="living" data-name="개별 차단 멀티탭">
+          <a class="card coupang" href="https://link.coupang.com/a/jS9tbKaL6a" target="_blank" rel="sponsored noopener" data-cat="living" data-source="coupang" data-name="개별 차단 멀티탭">
             <span class="card-top">
-              <span class="emoji" aria-hidden="true">🔌</span>
+              <span class="thumb"><svg aria-hidden="true"><use href="#ic-plug"/></svg></span>
               <span class="info">
-                <span class="cat">쿠팡 · 멀티탭</span><br>
+                <span class="meta-row"><span class="cat">멀티탭</span><span class="badge coupang">쿠팡 로켓</span></span>
                 <span class="item-name">개별 차단 멀티탭</span>
               </span>
             </span>
-            <span class="go coupang"><span class="badge">🚀 쿠팡</span><span class="txt">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span></span>
+            <span class="cta coupang">쿠팡 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
           </a>
 
         </div>
         <!-- 필수 대가성 문구 (쿠팡 하단) -->
-        <div class="disclosure coupang bottom" role="note">✱ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+        <div class="disclosure bottom" role="note">✱ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
       </div>
     </section>
+
+    <div class="empty" id="empty" role="status">
+      찾는 상품이 없어요 🙈
+      <small>다른 검색어를 입력하거나 ‘전체’를 눌러 보세요.</small>
+    </div>
 
     <!-- 필수 대가성 문구 (하단) -->
     <div class="disclosure bottom" role="note">✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
 
-    <div class="tip" style="margin-top:0">💡 구매 전 <span class="hl2">토스 특가·쿠팡 가격 한눈에 비교</span>해 보세요! 가격은 판매 페이지 기준입니다.</div>
-
     <footer class="foot">
-      <span class="logo-mini">노브레끼</span> · 생활꿀팁·절약 추천템 링크 허브<br>
-      상품 가격·배송·재고는 토스쇼핑·쿠팡 판매 페이지에서 확인해 주세요.
+      <div class="foot-brand">노브레끼 · 생활꿀팁·절약 추천템 링크 허브</div>
+      상품 가격·배송·재고는 토스쇼핑·쿠팡 판매 페이지에서 확인해 주세요. 가격은 판매 페이지 기준입니다.
+      <div class="credits">사진 출처: Wikimedia Commons — Mandu (Clementina, CC BY-SA 3.0) · Fried Rice (Gary Dee, CC BY-SA 4.0) · Garlic (Matthew Pilachowski, CC0) · Instant rice (Hyeon-Jeong Suk, CC BY 2.0) · Tuna can (Sevela.p, CC BY-SA 3.0) · A Floor Squeegee (MinhVN123, CC BY-SA 4.0) · Charging smartphone with powerbank (Santeri Viinamäki, CC BY-SA 4.0) · A Romoss power bank (Shwangtianyuan, CC BY-SA 4.0). 그 밖의 품목은 아이콘으로 표시했습니다.</div>
     </footer>
   </main>
 </div>
@@ -761,20 +645,27 @@
   var bundleSection = document.getElementById('bundleSection');
   var allSection = document.getElementById('allSection');
   var coupangSection = document.getElementById('coupangSection');
-  var bundleItems = Array.prototype.slice.call(document.querySelectorAll('#bundle .item-row'));
-  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var bundleItems = Array.prototype.slice.call(document.querySelectorAll('#bundle .card'));
+  var gridItems = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
   var coupangItems = Array.prototype.slice.call(document.querySelectorAll('#coupangGrid .card'));
-  var allItems = bundleItems.concat(cards, coupangItems);
+  var allItems = bundleItems.concat(gridItems, coupangItems);
   var empty = document.getElementById('empty');
   var search = document.getElementById('search');
   var clearBtn = document.getElementById('clearBtn');
   var current = 'all';
 
+  function matches(el, f){
+    if (f === 'all') return true;
+    if (f === 'coupang') return el.getAttribute('data-source') === 'coupang';
+    return el.getAttribute('data-cat') === f;
+  }
+
   function updateCounts(){
-    var counts = {all: allItems.length};
+    var counts = {all: allItems.length, coupang: 0};
     allItems.forEach(function(el){
       var c = el.getAttribute('data-cat');
       if (c) counts[c] = (counts[c] || 0) + 1;
+      if (el.getAttribute('data-source') === 'coupang') counts.coupang++;
     });
     tabs.forEach(function(tab){
       var f = tab.getAttribute('data-filter');
@@ -786,26 +677,24 @@
   function norm(s){
     return (s || '').toLowerCase().replace(/\s+/g, '');
   }
+
   function apply(){
     var q = norm(search.value.trim());
     clearBtn.classList.toggle('show', search.value.length > 0);
-    var visible = 0;
-    var bundleVisible = 0, gridVisible = 0, coupangVisible = 0;
+    var visible = 0, bundleVisible = 0, gridVisible = 0, coupangVisible = 0;
 
     allItems.forEach(function(el){
-      var catOk = (current === 'all' || el.getAttribute('data-cat') === current);
-      var qOk = (!q || norm(el.getAttribute('data-name')).indexOf(q) !== -1);
-      var show = catOk && qOk;
+      var show = matches(el, current) && (!q || norm(el.getAttribute('data-name')).indexOf(q) !== -1);
       el.style.display = show ? '' : 'none';
       if (show) {
         visible++;
-        if (el.classList.contains('item-row')) bundleVisible++;
-        else if (el.classList.contains('coupang')) coupangVisible++;
+        if (bundleItems.indexOf(el) !== -1) bundleVisible++;
+        else if (coupangItems.indexOf(el) !== -1) coupangVisible++;
         else gridVisible++;
       }
     });
     bundleSection.style.display = bundleVisible > 0 ? '' : 'none';
-    allSection.style.display = (gridVisible > 0 || visible === 0) ? '' : 'none';
+    allSection.style.display = gridVisible > 0 ? '' : 'none';
     coupangSection.style.display = coupangVisible > 0 ? '' : 'none';
     empty.classList.toggle('show', visible === 0);
   }
