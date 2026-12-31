@@ -222,17 +222,14 @@
   .empty.show{display:block}
   .empty small{display:block;margin-top:8px;font-size:14.5px;font-weight:600;color:var(--ink-2)}
 
-  /* ── 맨 위로 버튼 ── */
-  .to-top{
-    position:fixed;right:16px;bottom:18px;z-index:40;
-    width:54px;height:54px;border-radius:50%;
-    border:1.5px solid #111827;background:#111827;color:#fff;
-    font-size:12.5px;font-weight:800;line-height:1.15;
-    display:none;flex-direction:column;align-items:center;justify-content:center;
-    box-shadow:0 6px 16px rgba(15,23,42,.25);cursor:pointer;
+  /* ── 맨 위(빠른 찾기)로 가기 버튼 ── */
+  .top-link{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    margin-top:20px;min-height:52px;border-radius:14px;
+    border:1.5px solid #111827;background:#fff;color:#111827;
+    font-size:15px;font-weight:800;letter-spacing:-.2px;
   }
-  .to-top.show{display:flex}
-  .to-top .up{font-size:16px;line-height:1}
+  .top-link:hover{background:#111827;color:#fff}
 
   /* ── 푸터 ── */
   .foot{margin-top:24px;text-align:center;font-size:13.5px;font-weight:600;color:var(--ink-3);line-height:1.7}
@@ -295,7 +292,7 @@
   </header>
 
   <!-- 빠른 찾기: 카테고리 탭 + 검색 -->
-  <section class="finder" aria-labelledby="finderTitle">
+  <section class="finder" id="finder" aria-labelledby="finderTitle">
     <h2 class="finder-title" id="finderTitle">🔎 영상별 / 카테고리 빠른 찾기</h2>
     <p class="finder-sub">버튼 한 번 누르면 해당 품목만 바로 보여요.</p>
     <div class="search-box">
@@ -752,6 +749,8 @@
       <small>다른 검색어를 입력하거나 ‘전체’ 버튼을 눌러 보세요.</small>
     </div>
 
+    <a class="top-link" href="#finder">▲ 맨 위 · 카테고리 빠른 찾기로 가기</a>
+
     <!-- 대가성 고지 (하단) -->
     <div class="disclosure bottom" role="note">이 페이지는 제휴 활동의 일환으로 구매 발생 시 일정 수수료를 받습니다.</div>
 
@@ -763,8 +762,6 @@
   </main>
 </div>
 
-<button class="to-top" id="toTop" type="button" aria-label="맨 위로 이동"><span class="up" aria-hidden="true">▲</span>맨 위</button>
-
 <script>
 (function(){
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
@@ -775,7 +772,6 @@
   var empty = document.getElementById('empty');
   var search = document.getElementById('search');
   var clearBtn = document.getElementById('clearBtn');
-  var toTop = document.getElementById('toTop');
   var current = 'all';
   var tabNames = {};
   tabs.forEach(function(t){ tabNames[t.getAttribute('data-filter')] = t.querySelector('.tab-label').textContent.trim(); });
@@ -842,12 +838,6 @@
     search.value = '';
     search.focus();
     apply();
-  });
-  window.addEventListener('scroll', function(){
-    toTop.classList.toggle('show', window.scrollY > 700);
-  }, {passive: true});
-  toTop.addEventListener('click', function(){
-    window.scrollTo({top: 0, behavior: 'smooth'});
   });
   updateCounts();
   apply();
