@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>노브레끼 | 생활꿀팁·절약 추천템</title>
-<meta name="description" content="노브레끼 영상에서 소개한 생활꿀팁·절약 추천템 34개를 한눈에 모아 둔 링크 허브입니다. 토스 특가·최저가 확인 · 버튼만 누르면 바로 이동해요. 이 페이지는 제휴 활동의 일환으로 구매 발생 시 일정 수수료를 받습니다.">
+<meta name="description" content="노브레끼 영상에서 소개한 생활꿀팁·절약 추천템 37개를 한눈에 모아 둔 링크 허브입니다. 토스 특가·최저가 확인 · 버튼만 누르면 바로 이동해요. 이 페이지는 제휴 활동의 일환으로 구매 발생 시 일정 수수료를 받습니다.">
 <meta name="theme-color" content="#F4F6F9">
-<meta property="og:title" content="노브레끼 | 생활꿀팁·절약 추천템 34개">
-<meta property="og:description" content="영상에서 소개한 알짜템 34개를 토스 특가·쿠팡 가격으로 한눈에. 버튼만 누르면 바로 이동해요.">
+<meta property="og:title" content="노브레끼 | 생활꿀팁·절약 추천템 37개">
+<meta property="og:description" content="영상에서 소개한 알짜템 37개를 토스 특가·쿠팡 가격으로 한눈에. 버튼만 누르면 바로 이동해요.">
 <meta property="og:type" content="website">
 <style>
   :root{
@@ -243,6 +243,59 @@
     .card-foot{flex-direction:row;align-items:center;justify-content:space-between}
     .cta{width:auto;flex:0 0 auto;padding:0 18px;min-width:190px}
   }
+
+  /* ── 🔥 최상단 고정 카드: 오늘 영상 대표 상품 ── */
+  .featured{
+    margin:10px 0 2px;
+    background:linear-gradient(180deg,#FFF6E9 0%,#FFFFFF 55%);
+    border:2.5px solid var(--coupang);
+    border-radius:22px;
+    box-shadow:0 10px 26px rgba(198,40,40,.16);
+    padding:14px 14px 11px;
+  }
+  .featured-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .featured-kicker{
+    display:inline-block;background:var(--coupang);color:#fff;
+    font-size:17px;font-weight:900;letter-spacing:-.3px;
+    padding:7px 13px;border-radius:999px;line-height:1.25;
+  }
+  .featured-tag{font-size:13.5px;font-weight:800;color:var(--coupang-dark)}
+  .featured-title{margin:9px 0 0;font-size:25px;font-weight:900;letter-spacing:-.7px;line-height:1.24;color:var(--ink)}
+  .featured-title .hot{color:var(--coupang)}
+  .featured-sub{margin:5px 0 0;font-size:15px;font-weight:700;color:var(--ink-2);line-height:1.42}
+  .featured-products{display:flex;flex-direction:column;gap:8px;margin-top:11px}
+  .fbtn{
+    display:flex;align-items:flex-start;gap:11px;
+    padding:11px 14px;border-radius:16px;
+    background:var(--coupang);color:#fff;
+    box-shadow:0 4px 12px rgba(198,40,40,.24);
+    transition:background .15s ease;
+  }
+  .fbtn:hover,.fbtn:focus-visible{background:var(--coupang-dark)}
+  .fbtn.toss{background:var(--toss);box-shadow:0 4px 12px rgba(27,100,218,.24)}
+  .fbtn.toss:hover,.fbtn.toss:focus-visible{background:var(--toss-dark)}
+  .fbtn.toss .fdesc{color:#DCEBFF}
+  .fbtn .fnum{
+    flex:0 0 auto;width:34px;height:34px;border-radius:50%;
+    background:rgba(255,255,255,.24);
+    display:flex;align-items:center;justify-content:center;
+    font-size:18px;font-weight:900;line-height:1;margin-top:1px;
+  }
+  .fbtn .ftext{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1 1 auto}
+  .fbtn .fname{font-size:18.5px;font-weight:900;line-height:1.28;letter-spacing:-.35px}
+  .fbtn .fdesc{font-size:14px;font-weight:700;line-height:1.36;color:#FFE3DF}
+  .fbtn .fgo{
+    align-self:flex-start;display:inline-flex;align-items:center;gap:4px;
+    margin-top:3px;padding:4px 11px;border-radius:999px;
+    background:rgba(255,255,255,.22);color:#fff;
+    font-size:15px;font-weight:900;letter-spacing:-.2px;line-height:1.35;
+  }
+  .featured .fdisc{
+    margin:9px 0 0;font-size:12.5px;font-weight:700;color:var(--ink-3);
+    line-height:1.5;text-align:center;
+  }
+  .featured .fdisc span{display:block}
+
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     *{transition:none !important}
@@ -285,14 +338,54 @@
         <p class="brand-sub">생활꿀팁 · 절약 추천템</p>
       </div>
     </div>
-    <p class="lead">영상에서 소개한 <strong>알짜템 34개</strong>를 한곳에 모았어요.</p>
+  </header>
+
+  <!-- 🔥 최상단 고정 카드 (스크롤 0번): 오늘 영상 대표 상품 — 보일러 올리기 전 발난로 세트 -->
+  <section class="featured" id="featured" aria-label="🔥 오늘 영상 대표 상품 — 보일러 올리기 전 발난로 세트" aria-labelledby="featuredTitle">
+    <div class="featured-head">
+      <span class="featured-kicker">🔥 오늘 영상 대표 상품</span>
+      <span class="featured-tag">보일러 23°C 올리기 전에</span>
+    </div>
+    <h2 class="featured-title" id="featuredTitle">보일러 올리기 전 <span class="hot">발난로 세트</span></h2>
+    <p class="featured-sub">195W 발난로면 하루 4시간·한 달 <strong>6,020원</strong> — 보일러를 올리기 전에 발부터 데우세요.</p>
+    <div class="featured-products">
+      <a class="fbtn" href="https://link.coupang.com/a/jXaHKc9tSu" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_top" data-platform="coupang" data-featured="1" data-item="야쿠다 파티션히터 접이식 5면 발난로" data-name="야쿠다 파티션히터 접이식 5면 발난로 (3단 온도 조절·타이머·전원 자동 차단 전기 히팅패드)">
+        <span class="fnum" aria-hidden="true">1</span>
+        <span class="ftext">
+          <span class="fname">야쿠다 파티션히터 접이식 5면 발난로</span>
+          <span class="fdesc">195W · 3단 온도 조절 · 타이머 · 전원 자동 차단</span>
+          <span class="fgo">쿠팡에서 가격 확인 <span aria-hidden="true">→</span></span>
+        </span>
+      </a>
+      <a class="fbtn" href="https://link.coupang.com/a/jXhngzdrIi" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_top" data-platform="coupang" data-featured="1" data-item="WAP 무선 온열 슬리퍼" data-name="WAP 발난로 무선 온열 슬리퍼 (충전식 3단 온도조절 · 3000mAh, 48,600원)">
+        <span class="fnum" aria-hidden="true">2</span>
+        <span class="ftext">
+          <span class="fname">WAP 발난로 무선 온열 슬리퍼</span>
+          <span class="fdesc">충전식 3단 온도조절 · 3000mAh · 48,600원</span>
+          <span class="fgo">쿠팡에서 가격 확인 <span aria-hidden="true">→</span></span>
+        </span>
+      </a>
+      <a class="fbtn toss" href="https://toss.shopping/_m/NOffhGPd" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_top" data-platform="toss" data-featured="1" data-item="머레이 발열 파티션 발난로" data-name="머레이 발열 파티션 발난로, LY-PH4, 다크그레이, 1개">
+        <span class="fnum" aria-hidden="true">3</span>
+        <span class="ftext">
+          <span class="fname">머레이 발열 파티션 발난로</span>
+          <span class="fdesc">LY-PH4 · 다크그레이 · 1개 · 토스 특가·최저가 확인</span>
+          <span class="fgo">토스에서 가격 확인 <span aria-hidden="true">→</span></span>
+        </span>
+      </a>
+    </div>
+    <p class="fdisc"><span>✱ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span><span>✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
+  </section>
+
+  <div class="hero-tail">
+    <p class="lead">영상에서 소개한 <strong>알짜템 37개</strong>를 한곳에 모았어요.</p>
     <p class="guide">토스 특가·최저가 확인 · 버튼만 누르면 바로 이동해요</p>
     <div class="disclosure" role="note"><span class="d-label">광고 안내</span><span>이 페이지는 제휴 활동의 일환으로 구매 발생 시 일정 수수료를 받습니다.</span></div>
     <a class="yt-btn" href="https://www.youtube.com/@Nobrake.no1?sub_confirmation=1" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
       노브레끼 유튜브 구독하기
     </a>
-  </header>
+  </div>
 
   <!-- 빠른 찾기: 카테고리 탭 + 검색 -->
   <section class="finder" id="finder" aria-labelledby="finderTitle">
@@ -304,15 +397,15 @@
       <button id="clearBtn" class="search-clear" type="button" aria-label="검색어 지우기">✕</button>
     </div>
     <div class="tabs" role="group" aria-label="카테고리 빠른 찾기 버튼">
-        <button class="tab" type="button" data-filter="all" aria-pressed="true"><span class="tab-label">전체</span> <span class="cnt">34</span></button>
-        <button class="tab" type="button" data-filter="today" aria-pressed="false"><span class="tab-label">🔥 오늘 추천</span> <span class="cnt">3</span></button>
+        <button class="tab" type="button" data-filter="all" aria-pressed="true"><span class="tab-label">전체</span> <span class="cnt">37</span></button>
+        <button class="tab" type="button" data-filter="today" aria-pressed="false"><span class="tab-label">🔥 오늘 추천</span> <span class="cnt">6</span></button>
         <button class="tab" type="button" data-filter="food" aria-pressed="false"><span class="tab-label">식비·주방</span> <span class="cnt">12</span></button>
-        <button class="tab" type="button" data-filter="winter" aria-pressed="false"><span class="tab-label">겨울·난방</span> <span class="cnt">8</span></button>
+        <button class="tab" type="button" data-filter="winter" aria-pressed="false"><span class="tab-label">겨울·난방</span> <span class="cnt">11</span></button>
         <button class="tab" type="button" data-filter="bath" aria-pressed="false"><span class="tab-label">욕실·청소</span> <span class="cnt">5</span></button>
         <button class="tab" type="button" data-filter="fishing" aria-pressed="false"><span class="tab-label">얼음낚시</span> <span class="cnt">3</span></button>
         <button class="tab" type="button" data-filter="festival" aria-pressed="false"><span class="tab-label">겨울축제·방한</span> <span class="cnt">3</span></button>
         <button class="tab" type="button" data-filter="travel" aria-pressed="false"><span class="tab-label">여행·생활</span> <span class="cnt">3</span></button>
-        <button class="tab" type="button" data-filter="coupang" aria-pressed="false"><span class="tab-label">쿠팡</span> <span class="cnt">10</span></button>
+        <button class="tab" type="button" data-filter="coupang" aria-pressed="false"><span class="tab-label">쿠팡</span> <span class="cnt">12</span></button>
     </div>
   </section>
 
@@ -323,6 +416,51 @@
     </div>
 
     <div class="grid" id="grid">
+      <a class="card" href="https://link.coupang.com/a/jXaHKc9tSu" target="_blank" rel="sponsored noopener" data-source="nobrake_hub" data-platform="coupang" data-category="winter" data-cat-label="겨울·난방" data-today="1" data-item="야쿠다 파티션히터 접이식 5면 발난로" data-name="야쿠다 파티션히터 접이식 5면 발난로 (3단 온도 조절·타이머·전원 자동 차단 전기 히팅패드), 195W">
+        <span class="card-top">
+          <span class="thumb"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-flame"/></svg></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge coupang">쿠팡</span><span class="cat">겨울·난방</span><span class="badge today">🔥 오늘 대표</span></span>
+            <span class="item-name">야쿠다 파티션히터 접이식 5면 발난로 (195W·3단·타이머)</span>
+          </span>
+        </span>
+        <span class="note">보일러 올리기 전에 발만 데우는 195W 접이식 5면 발난로. 3단 온도 조절·타이머·전원 자동 차단. 하루 4시간 한 달이면 약 6,020원이에요.</span>
+        <span class="card-foot">
+          <span class="verified">2027-01-01 확인</span>
+          <span class="cta coupang">쿠팡에서 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
+      <a class="card" href="https://link.coupang.com/a/jXhngzdrIi" target="_blank" rel="sponsored noopener" data-source="nobrake_hub" data-platform="coupang" data-category="winter" data-cat-label="겨울·난방" data-today="1" data-item="WAP 무선 온열 슬리퍼" data-name="WAP 발난로 무선 온열 슬리퍼 (충전식 3단 온도조절·3000mAh, 48,600원)">
+        <span class="card-top">
+          <span class="thumb"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-glove"/></svg></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge coupang">쿠팡</span><span class="cat">겨울·난방</span><span class="badge today">🔥 오늘 대표</span></span>
+            <span class="item-name">WAP 발난로 무선 온열 슬리퍼 (충전식 3단·3000mAh)</span>
+          </span>
+        </span>
+        <span class="note">충전식 3단 온도조절 무선 온열 슬리퍼(3000mAh), 48,600원. 잠들 때는 끄고, 세탁 전 배터리를 분리하세요.</span>
+        <span class="card-foot">
+          <span class="verified">2027-01-01 확인</span>
+          <span class="cta coupang">쿠팡에서 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
+      <a class="card" href="https://toss.shopping/_m/NOffhGPd" target="_blank" rel="sponsored noopener" data-source="nobrake_hub" data-platform="toss" data-category="winter" data-cat-label="겨울·난방" data-today="1" data-item="머레이 발열 파티션 발난로" data-name="머레이 발열 파티션 발난로, LY-PH4, 다크그레이, 1개">
+        <span class="card-top">
+          <span class="thumb"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-flame"/></svg></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="cat">겨울·난방</span><span class="badge today">🔥 오늘 대표</span></span>
+            <span class="item-name">머레이 발열 파티션 발난로, LY-PH4, 다크그레이, 1개</span>
+          </span>
+        </span>
+        <span class="note">보일러 올리기 전에 발만 데우는 파티션 발난로. 옵션·가격은 토스쇼핑 페이지에서 확인하세요.</span>
+        <span class="card-foot">
+          <span class="verified">2027-01-01 확인</span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
       <a class="card" href="https://toss.shopping/_m/3EPF8pAk" target="_blank" rel="sponsored noopener" data-source="nobrake_hub" data-platform="toss" data-category="food" data-cat-label="식비·주방" data-item="엔드세이브 32구 계란 트레이" data-name="[냉장고 금기] 엔드세이브 32구 계란 트레이, 1개">
         <span class="card-top">
           <span class="thumb"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-egg"/></svg></span>
