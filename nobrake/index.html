@@ -265,8 +265,8 @@
   .featured-sub{margin:5px 0 0;font-size:15px;font-weight:700;color:var(--ink-2);line-height:1.42}
   .featured-products{display:flex;flex-direction:column;gap:8px;margin-top:11px}
   .fbtn{
-    display:flex;align-items:flex-start;gap:11px;
-    padding:11px 14px;border-radius:16px;
+    display:flex;align-items:center;gap:10px;
+    padding:10px 11px;border-radius:16px;
     background:var(--coupang);color:#fff;
     box-shadow:0 4px 12px rgba(198,40,40,.24);
     transition:background .15s ease;
@@ -275,26 +275,47 @@
   .fbtn.toss{background:var(--toss);box-shadow:0 4px 12px rgba(27,100,218,.24)}
   .fbtn.toss:hover,.fbtn.toss:focus-visible{background:var(--toss-dark)}
   .fbtn.toss .fdesc{color:#DCEBFF}
-  .fbtn .fnum{
-    flex:0 0 auto;width:34px;height:34px;border-radius:50%;
-    background:rgba(255,255,255,.24);
-    display:flex;align-items:center;justify-content:center;
-    font-size:18px;font-weight:900;line-height:1;margin-top:1px;
+  .fbtn.top{background:linear-gradient(180deg,#D9342F 0%,#B71C1C 100%);box-shadow:0 7px 18px rgba(198,40,40,.34)}
+  .fbtn.top:hover,.fbtn.top:focus-visible{background:var(--coupang-dark)}
+  .fbtn .fthumb{
+    position:relative;flex:0 0 auto;
+    width:66px;height:66px;border-radius:14px;overflow:hidden;
+    background:#fff;
+    box-shadow:0 3px 9px rgba(0,0,0,.24);
   }
+  .fbtn .fthumb img{display:block;width:100%;height:100%;object-fit:cover}
+  .fbtn .fnum{
+    position:absolute;left:4px;top:4px;
+    width:23px;height:23px;border-radius:50%;
+    background:rgba(17,24,39,.84);color:#fff;
+    border:1.5px solid rgba(255,255,255,.95);
+    display:flex;align-items:center;justify-content:center;
+    font-size:13px;font-weight:900;line-height:1;
+  }
+  .fbtn.top .fnum{background:#FFD43B;color:#3A2600;border-color:#fff}
   .fbtn .ftext{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1 1 auto}
-  .fbtn .fname{font-size:18.5px;font-weight:900;line-height:1.28;letter-spacing:-.35px}
-  .fbtn .fdesc{font-size:14px;font-weight:700;line-height:1.36;color:#FFE3DF}
+  .fbtn .fname{font-size:17.5px;font-weight:900;line-height:1.26;letter-spacing:-.45px}
+  .fbtn .fdesc{font-size:13.5px;font-weight:700;line-height:1.36;color:#FFE3DF}
   .fbtn .fgo{
     align-self:flex-start;display:inline-flex;align-items:center;gap:4px;
-    margin-top:3px;padding:4px 11px;border-radius:999px;
+    margin-top:2px;padding:4px 10px;border-radius:999px;
     background:rgba(255,255,255,.22);color:#fff;
-    font-size:15px;font-weight:900;letter-spacing:-.2px;line-height:1.35;
+    font-size:14.5px;font-weight:900;letter-spacing:-.2px;line-height:1.35;
   }
   .featured .fdisc{
     margin:9px 0 0;font-size:12.5px;font-weight:700;color:var(--ink-3);
     line-height:1.5;text-align:center;
   }
   .featured .fdisc span{display:block}
+
+  @media (min-width:560px){
+    .fbtn{gap:14px;padding:12px 16px}
+    .fbtn .fthumb{width:84px;height:84px;border-radius:16px}
+    .fbtn .fnum{left:5px;top:5px;width:27px;height:27px;font-size:14.5px}
+    .fbtn .fname{font-size:19.5px}
+    .fbtn .fdesc{font-size:14.5px}
+    .fbtn .fgo{font-size:15.5px}
+  }
 
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -349,24 +370,33 @@
     <h2 class="featured-title" id="featuredTitle">보일러 올리기 전 <span class="hot">발난로 세트</span></h2>
     <p class="featured-sub">195W 발난로면 하루 4시간·한 달 <strong>6,020원</strong> — 보일러를 올리기 전에 발부터 데우세요.</p>
     <div class="featured-products">
-      <a class="fbtn" href="https://link.coupang.com/a/jXaHKc9tSu" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_top" data-platform="coupang" data-featured="1" data-item="야쿠다 파티션히터 접이식 5면 발난로" data-name="야쿠다 파티션히터 접이식 5면 발난로 (3단 온도 조절·타이머·전원 자동 차단 전기 히팅패드)">
-        <span class="fnum" aria-hidden="true">1</span>
-        <span class="ftext">
-          <span class="fname">야쿠다 파티션히터 접이식 5면 발난로</span>
-          <span class="fdesc">195W · 3단 온도 조절 · 타이머 · 전원 자동 차단</span>
-          <span class="fgo">쿠팡에서 가격 확인 <span aria-hidden="true">→</span></span>
+      <a class="fbtn top" href="https://link.coupang.com/a/jXhngzdrIi" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_top" data-platform="coupang" data-featured="1" data-rank="1" data-item="WAP 무선 온열 슬리퍼" data-name="WAP 발난로 무선 온열 슬리퍼 (충전식 3단 온도조절 · 3000mAh, 48,600원)">
+        <span class="fthumb">
+          <img src="images/wap_slipper.jpg" width="132" height="132" alt="WAP 발난로 무선 온열 슬리퍼 상품 사진" fetchpriority="high">
+          <span class="fnum" aria-hidden="true">1</span>
         </span>
-      </a>
-      <a class="fbtn" href="https://link.coupang.com/a/jXhngzdrIi" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_top" data-platform="coupang" data-featured="1" data-item="WAP 무선 온열 슬리퍼" data-name="WAP 발난로 무선 온열 슬리퍼 (충전식 3단 온도조절 · 3000mAh, 48,600원)">
-        <span class="fnum" aria-hidden="true">2</span>
         <span class="ftext">
           <span class="fname">WAP 발난로 무선 온열 슬리퍼</span>
           <span class="fdesc">충전식 3단 온도조절 · 3000mAh · 48,600원</span>
           <span class="fgo">쿠팡에서 가격 확인 <span aria-hidden="true">→</span></span>
         </span>
       </a>
-      <a class="fbtn toss" href="https://toss.shopping/_m/NOffhGPd" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_top" data-platform="toss" data-featured="1" data-item="머레이 발열 파티션 발난로" data-name="머레이 발열 파티션 발난로, LY-PH4, 다크그레이, 1개">
-        <span class="fnum" aria-hidden="true">3</span>
+      <a class="fbtn" href="https://link.coupang.com/a/jXaHKc9tSu" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_top" data-platform="coupang" data-featured="1" data-rank="2" data-item="야쿠다 파티션히터 접이식 5면 발난로" data-name="야쿠다 파티션히터 접이식 5면 발난로 (3단 온도 조절·타이머·전원 자동 차단 전기 히팅패드)">
+        <span class="fthumb">
+          <img src="images/yakuda_heater.jpg" width="132" height="132" alt="야쿠다 파티션히터 접이식 5면 발난로 상품 사진" loading="lazy" decoding="async">
+          <span class="fnum" aria-hidden="true">2</span>
+        </span>
+        <span class="ftext">
+          <span class="fname">야쿠다 파티션히터 접이식 5면 발난로</span>
+          <span class="fdesc">195W · 3단 온도 조절 · 타이머 · 전원 자동 차단</span>
+          <span class="fgo">쿠팡에서 가격 확인 <span aria-hidden="true">→</span></span>
+        </span>
+      </a>
+      <a class="fbtn toss" href="https://toss.shopping/_m/NOffhGPd" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_top" data-platform="toss" data-featured="1" data-rank="3" data-item="머레이 발열 파티션 발난로" data-name="머레이 발열 파티션 발난로, LY-PH4, 다크그레이, 1개">
+        <span class="fthumb">
+          <img src="images/merray_heater.jpg" width="132" height="132" alt="머레이 발열 파티션 발난로 LY-PH4 상품 사진" loading="lazy" decoding="async">
+          <span class="fnum" aria-hidden="true">3</span>
+        </span>
         <span class="ftext">
           <span class="fname">머레이 발열 파티션 발난로</span>
           <span class="fdesc">LY-PH4 · 다크그레이 · 1개 · 토스 특가·최저가 확인</span>
