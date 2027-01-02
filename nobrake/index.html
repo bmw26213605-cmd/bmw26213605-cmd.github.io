@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>노브레끼 | 생활꿀팁·절약 추천템</title>
-<meta name="description" content="노브레끼 영상에서 소개한 생활꿀팁·절약 추천템 37개를 한눈에 모아 둔 링크 허브입니다. 토스 특가·최저가 확인 · 버튼만 누르면 바로 이동해요. 이 페이지는 제휴 활동의 일환으로 구매 발생 시 일정 수수료를 받습니다.">
+<meta name="description" content="노브레끼 영상에서 소개한 생활꿀팁·절약 추천템 31개와 🎣 2027 겨울 얼음축제 한방 준비 10개, 모두 41개를 한눈에 모아 둔 링크 허브입니다. 토스 특가·최저가 확인 · 버튼만 누르면 바로 이동해요. 이 페이지는 제휴 활동의 일환으로 구매 발생 시 일정 수수료를 받습니다.">
 <meta name="theme-color" content="#F4F6F9">
-<meta property="og:title" content="노브레끼 | 생활꿀팁·절약 추천템 37개">
-<meta property="og:description" content="영상에서 소개한 알짜템 37개를 토스 특가·쿠팡 가격으로 한눈에. 버튼만 누르면 바로 이동해요.">
+<meta property="og:title" content="노브레끼 | 생활꿀팁·절약 추천템 41개">
+<meta property="og:description" content="영상에서 소개한 알짜템 41개를 토스 특가·쿠팡 가격으로 한눈에. 겨울 얼음축제 준비물 10개도 모았어요.">
 <meta property="og:type" content="website">
 <style>
   :root{
@@ -220,7 +220,15 @@
     font-size:17px;font-weight:800;color:var(--ink);
   }
   .empty.show{display:block}
+  .empty .e-msg{display:block}
   .empty small{display:block;margin-top:8px;font-size:14.5px;font-weight:600;color:var(--ink-2)}
+  .empty .e-jump{
+    display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    margin-top:14px;min-height:50px;padding:0 18px;border-radius:14px;
+    background:var(--toss);color:#fff;font-size:15px;font-weight:800;letter-spacing:-.2px;
+  }
+  .empty .e-jump:hover{background:var(--toss-dark)}
+  .empty .e-jump[hidden]{display:none}
 
   /* ── 맨 위(빠른 찾기)로 가기 버튼 ── */
   .top-link{
@@ -317,6 +325,66 @@
     .fbtn .fgo{font-size:15.5px}
   }
 
+  /* ── 🎣 2027 겨울 얼음축제 한방 준비 전용 코너 ── */
+  .icefest{
+    margin:16px 0 0;
+    background:linear-gradient(180deg,#EAF4FF 0%,#FFFFFF 46%);
+    border:2px solid #1B64DA;
+    border-radius:22px;
+    box-shadow:0 10px 24px rgba(27,100,218,.14);
+    padding:14px 13px 12px;
+    scroll-margin-top:12px;
+  }
+  .icefest-kicker{
+    display:inline-block;margin:0;
+    background:linear-gradient(135deg,#1B64DA,#0F3E8A);color:#fff;
+    font-size:17px;font-weight:900;letter-spacing:-.35px;
+    padding:8px 14px;border-radius:999px;line-height:1.25;
+    box-shadow:0 5px 14px rgba(27,100,218,.28);
+  }
+  .icefest-sub{
+    margin:10px 0 0;font-size:16px;font-weight:900;letter-spacing:-.3px;
+    color:#0F3E8A;line-height:1.42;
+  }
+  .icefest-warn{
+    margin:7px 0 0;display:inline-block;
+    background:#FFF4E5;border:1.5px solid #FFD08A;border-radius:10px;
+    padding:6px 10px;font-size:13.5px;font-weight:800;color:#8A4300;line-height:1.4;
+  }
+  .icefest-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .icefest-chips .chip{
+    display:inline-block;font-size:13px;font-weight:800;line-height:1.2;
+    padding:6px 10px;border-radius:999px;
+    background:#fff;border:1.5px solid #BBD5FB;color:#134FB8;white-space:nowrap;
+  }
+  .icefest-group{
+    grid-column:1 / -1;
+    display:flex;align-items:center;gap:9px;
+    margin:2px 0 -2px;font-size:14.5px;font-weight:900;
+    letter-spacing:-.3px;color:#134FB8;line-height:1.3;
+  }
+  .icefest-group::after{content:"";flex:1 1 auto;height:2px;border-radius:2px;background:#CFE1FA}
+  .icefest-group .g-note{font-size:13px;font-weight:800;color:#4E5968}
+  .icefest-list{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+  .icefest .card-foot{flex-direction:column;align-items:stretch;gap:8px}
+  .icefest .verified{white-space:nowrap}
+  .icefest .cta{width:100%;min-width:0}
+  .badge.ice{background:#E8F3FF;color:#134FB8;border:1px solid #BBD5FB}
+  .badge.ice2{background:#EFFFEF;color:#0F6B2E;border:1px solid #B7E7C4}
+  .card .price.now{color:#C62828}
+  .icefest-disc{
+    margin:12px 0 0;padding:9px 10px;
+    background:#fff;border:1px dashed #B8C0CC;border-radius:12px;
+    font-size:13px;font-weight:700;color:#333D4B;line-height:1.55;text-align:center;
+  }
+  .icefest-disc span{display:block}
+
+  @media (min-width:560px){
+    .icefest{padding:16px 16px 14px}
+    .icefest-list{grid-template-columns:1fr 1fr;gap:14px}
+    .icefest-kicker{font-size:19px;padding:9px 16px}
+  }
+
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     *{transition:none !important}
@@ -408,7 +476,7 @@
   </section>
 
   <div class="hero-tail">
-    <p class="lead">영상에서 소개한 <strong>알짜템 37개</strong>를 한곳에 모았어요.</p>
+    <p class="lead">영상에서 소개한 <strong>알짜템 31개</strong>와 <strong>🎣 겨울 얼음축제 준비물 10개</strong>를 한곳에 모았어요.</p>
     <p class="guide">토스 특가·최저가 확인 · 버튼만 누르면 바로 이동해요</p>
     <div class="disclosure" role="note"><span class="d-label">광고 안내</span><span>이 페이지는 제휴 활동의 일환으로 구매 발생 시 일정 수수료를 받습니다.</span></div>
     <a class="yt-btn" href="https://www.youtube.com/@Nobrake.no1?sub_confirmation=1" target="_blank" rel="noopener">
@@ -416,6 +484,179 @@
       노브레끼 유튜브 구독하기
     </a>
   </div>
+
+  <!-- 🎣 2단: 2027 겨울 얼음축제 한방 준비 전용 코너 -->
+  <section class="icefest" id="icefest" aria-labelledby="icefestTitle">
+    <h2 class="icefest-kicker" id="icefestTitle">🎣 2027 겨울 얼음축제 한방 준비</h2>
+    <p class="icefest-sub">화천 산천어축제 1/9~1/31 · 평창 · 홍천 · 빙어축제 공용!</p>
+    <p class="icefest-warn">※ 화천 낚시터는 아이스박스·생미끼 반입 금지</p>
+    <div class="icefest-chips">
+      <span class="chip">🐟 화천 산천어 1/9~1/31</span>
+      <span class="chip">🎣 평창 송어</span>
+      <span class="chip">❄️ 홍천 · 빙어축제 공용</span>
+    </div>
+    <div class="icefest-list">
+
+      <p class="icefest-group">🛒 쿠팡 알짜 4종 <span class="g-note">오늘 확인</span></p>
+
+      <a class="card" href="https://link.coupang.com/a/jYbytvAHS0" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_icefest" data-platform="coupang" data-category="festival" data-cat-label="겨울축제·방한" data-item="싸파 빙어 산천어 올인원 낚시 세트" data-name="싸파 빙어 산천어 올인원 낚시 세트 (12,000원)">
+        <span class="card-top">
+          <span class="thumb"><img src="images/sapa_allinone_set.jpg" width="72" height="72" alt="싸파 빙어 산천어 올인원 낚시 세트 상품 사진" loading="lazy"></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge coupang">쿠팡</span><span class="badge ice">입문 로켓</span></span>
+            <span class="item-name">싸파 빙어 산천어 올인원 낚시 세트</span>
+            <span class="price">12,000원 · 40%↓</span>
+          </span>
+        </span>
+        <span class="note">낚싯대·릴·뜰채·채비·미끼까지 한 번에. 로켓배송이라 축제 전날 늦게 사도 새벽에 도착해요.</span>
+        <span class="card-foot">
+          <span class="verified">2027-01-02 확인</span>
+          <span class="cta coupang">쿠팡에서 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
+      <a class="card" href="https://link.coupang.com/a/jX89bNwSVo" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_icefest" data-platform="coupang" data-category="festival" data-cat-label="겨울축제·방한" data-item="송어 산천어 얼음낚시 3인 종합 풀세트" data-name="송어 산천어 얼음낚시 초간편 3인 종합 풀세트 (미니릴 3 + 뜰채 1 + 메탈지그 6, 37,900원)">
+        <span class="card-top">
+          <span class="thumb"><img src="images/three_person_ice_set.jpg" width="72" height="72" alt="송어 산천어 얼음낚시 3인 종합 풀세트 상품 사진" loading="lazy"></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge coupang">쿠팡</span><span class="badge ice">3인 가족</span></span>
+            <span class="item-name">송어 산천어 얼음낚시 초간편 3인 종합 풀세트</span>
+            <span class="price">37,900원 · 41%↓</span>
+          </span>
+        </span>
+        <span class="note">얼음 미니릴 낚싯대 3 + 얼음 뜰채 1 + 메탈지그 6. 셋이서 한 번에 입수하는 구성이에요.</span>
+        <span class="card-foot">
+          <span class="verified">2027-01-02 확인</span>
+          <span class="cta coupang">쿠팡에서 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
+      <a class="card" href="https://link.coupang.com/a/jYaLN4Mt52" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_icefest" data-platform="coupang" data-category="festival" data-cat-label="겨울축제·방한" data-item="bayb 아동용 방수 눈썰매 스노우 스키 팬츠" data-name="bayb 아동용 방수 눈썰매 스노우 스키 팬츠 (16,930원, 와우쿠폰 적용)">
+        <span class="card-top">
+          <span class="thumb"><img src="images/kids_snow_pants.jpg" width="72" height="72" alt="bayb 아동용 방수 눈썰매 스키 팬츠 상품 사진" loading="lazy"></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge coupang">쿠팡</span><span class="badge ice2">아이 동반</span></span>
+            <span class="item-name">bayb 아동용 방수 눈썰매 스노우 스키 팬츠</span>
+            <span class="price">16,930원 · 57%↓</span>
+          </span>
+        </span>
+        <span class="note">눈·물이 튀어도 젖지 않는 방수 스키 팬츠. 와우쿠폰 3,970원 적용가이고 상품평 220개예요.</span>
+        <span class="card-foot">
+          <span class="verified">2027-01-02 확인</span>
+          <span class="cta coupang">쿠팡에서 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
+      <a class="card" href="https://link.coupang.com/a/jYbagrHlLw" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_icefest" data-platform="coupang" data-category="festival" data-cat-label="겨울축제·방한" data-item="따블리에 유아 아동 방한 방수 스트링 패딩 부츠" data-name="따블리에 유아 아동 방한 방수 스트링 패딩 부츠 (29,200원)">
+        <span class="card-top">
+          <span class="thumb"><img src="images/kids_padding_boots.jpg" width="72" height="72" alt="따블리에 유아 아동 방한 방수 스트링 패딩 부츠 상품 사진" loading="lazy"></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge coupang">쿠팡</span><span class="badge ice2">아이 동반</span></span>
+            <span class="item-name">따블리에 유아 아동 방한 방수 스트링 패딩 부츠</span>
+            <span class="price">29,200원</span>
+          </span>
+        </span>
+        <span class="note">스트링을 조여 눈이 안 들어가고 고무 밑창이 방수되는 패딩 부츠. 상품평 259개예요.</span>
+        <span class="card-foot">
+          <span class="verified">2027-01-02 확인</span>
+          <span class="cta coupang">쿠팡에서 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
+      <p class="icefest-group">⚡ 토스 특가 6종 <span class="g-note">기존 추천템 통합</span></p>
+
+      <a class="card" href="https://toss.shopping/_m/tySyIp4s" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_icefest" data-platform="toss" data-category="fishing" data-cat-label="얼음낚시" data-item="릴 얼음 낚시대" data-name="릴 낚시대 얼음 산천어 웜 송어 채비 빙어 견지대, 1개">
+        <span class="card-top">
+          <span class="thumb"><img src="images/reel_ice_fishing_rod.jpg" width="72" height="72" alt="릴 얼음 낚시대 상품 사진" loading="lazy"></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="badge ice">낚시 장비</span></span>
+            <span class="item-name">릴 낚시대 얼음 산천어 웜 송어 채비 빙어 견지대, 1개</span>
+          </span>
+        </span>
+        <span class="note">얼음 낚시용 릴 낚시대와 산천어·송어·빙어 채비. 견지대까지 들어 있어요.</span>
+        <span class="card-foot">
+          <span class="verified">2026-12-31 확인</span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
+      <a class="card" href="https://toss.shopping/_m/nRVqqIej" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_icefest" data-platform="toss" data-category="fishing" data-cat-label="얼음낚시" data-item="YOUNG FISHING 낚시대 세트" data-name="YOUNG FISHING 낚시대 기본패키지 풀 세트 (입문용·보급형)">
+        <span class="card-top">
+          <span class="thumb"><img src="images/young_fishing_rod_set.jpg" width="72" height="72" alt="YOUNG FISHING 낚시대 세트 상품 사진" loading="lazy"></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="badge ice">낚시 장비</span></span>
+            <span class="item-name">YOUNG FISHING 낚시대 기본패키지 풀 세트 (입문용·보급형)</span>
+          </span>
+        </span>
+        <span class="note">입문용·보급형 낚시대 풀 세트. 처음 시작할 때 필요한 기본 구성이에요.</span>
+        <span class="card-foot">
+          <span class="verified">2026-12-31 확인</span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
+      <a class="card" href="https://toss.shopping/_m/PpCSgbXr" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_icefest" data-platform="toss" data-category="fishing" data-cat-label="얼음낚시" data-item="금호조침 카드채비" data-name="금호조침 물따라 빙글돌고 6본 카드채비 KS-251, 9호, 1개">
+        <span class="card-top">
+          <span class="thumb"><img src="images/geumho_card_rig.jpg" width="72" height="72" alt="금호조침 카드채비 상품 사진" loading="lazy"></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="badge ice">채비</span></span>
+            <span class="item-name">금호조침 물따라 빙글돌고 6본 카드채비 KS-251, 9호, 1개</span>
+          </span>
+        </span>
+        <span class="note">빙어용 &#x27;물따라 빙글돌고&#x27; 카드채비 6본(9호). 물결에 따라 움직여요.</span>
+        <span class="card-foot">
+          <span class="verified">2026-12-31 확인</span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
+      <a class="card" href="https://toss.shopping/_m/FNRvWCRc" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_icefest" data-platform="toss" data-category="festival" data-cat-label="겨울축제·방한" data-item="브리즈문 캠핑 의자" data-name="브리즈문 파우치형 접이식 휴대용 캠핑 의자 BM118, 탄베이지, 중형, 1개">
+        <span class="card-top">
+          <span class="thumb"><img src="images/breezemoon_chair.jpg" width="72" height="72" alt="브리즈문 캠핑 의자 상품 사진" loading="lazy"></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="badge ice">앉을 자리</span></span>
+            <span class="item-name">브리즈문 파우치형 접이식 휴대용 캠핑 의자 BM118, 탄베이지, 중형, 1개</span>
+          </span>
+        </span>
+        <span class="note">접어서 파우치에 넣는 캠핑 의자(BM118). 얼음 위에서 오래 앉아 있을 때 편해요.</span>
+        <span class="card-foot">
+          <span class="verified">2026-12-31 확인</span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
+      <a class="card" href="https://toss.shopping/_m/HkrJL9bD" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_icefest" data-platform="toss" data-category="festival" data-cat-label="겨울축제·방한" data-item="방한 터치 장갑" data-name="남녀공용 방한 터치 장갑, 블랙, L, 1개">
+        <span class="card-top">
+          <span class="thumb"><img src="images/winter_touch_gloves.jpg" width="72" height="72" alt="방한 터치 장갑 상품 사진" loading="lazy"></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="badge ice">방한</span></span>
+            <span class="item-name">남녀공용 방한 터치 장갑, 블랙, L, 1개</span>
+          </span>
+        </span>
+        <span class="note">장갑을 낀 채 화면이 눌리는 방한 장갑(블랙·L). 낚싯대 잡고 사진 찍을 때 좋아요.</span>
+        <span class="card-foot">
+          <span class="verified">2026-12-31 확인</span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+
+      <a class="card" href="https://toss.shopping/_m/FvwXd6Tc" target="_blank" rel="sponsored noopener" data-source="nobrake_hub_icefest" data-platform="toss" data-category="festival" data-cat-label="겨울축제·방한" data-item="쟈니베어 군인 핫팩" data-name="쟈니베어 군인 핫팩, 특대형, 180g, 30개">
+        <span class="card-top">
+          <span class="thumb"><img src="images/johnybear_hotpack.jpg" width="72" height="72" alt="쟈니베어 군인 핫팩 상품 사진" loading="lazy"></span>
+          <span class="info">
+            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="badge ice">방한</span></span>
+            <span class="item-name">쟈니베어 군인 핫팩, 특대형, 180g, 30개</span>
+          </span>
+        </span>
+        <span class="note">180g 특대형 핫팩 30개입. 얼음 위에서 몇 시간 서 있어도 손·발이 버텨요.</span>
+        <span class="card-foot">
+          <span class="verified">2026-12-31 확인</span>
+          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
+        </span>
+      </a>
+    </div>
+    <p class="icefest-disc"><span>✱ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span><span>✱ 이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
+  </section>
 
   <!-- 빠른 찾기: 카테고리 탭 + 검색 -->
   <section class="finder" id="finder" aria-labelledby="finderTitle">
@@ -427,13 +668,12 @@
       <button id="clearBtn" class="search-clear" type="button" aria-label="검색어 지우기">✕</button>
     </div>
     <div class="tabs" role="group" aria-label="카테고리 빠른 찾기 버튼">
-        <button class="tab" type="button" data-filter="all" aria-pressed="true"><span class="tab-label">전체</span> <span class="cnt">37</span></button>
-        <button class="tab" type="button" data-filter="today" aria-pressed="false"><span class="tab-label">🔥 오늘 추천</span> <span class="cnt">6</span></button>
+        <button class="tab" type="button" data-filter="all" aria-pressed="true"><span class="tab-label">전체</span> <span class="cnt">31</span></button>
+        <button class="tab" type="button" data-filter="today" aria-pressed="false"><span class="tab-label">🔥 오늘 추천</span> <span class="cnt">5</span></button>
         <button class="tab" type="button" data-filter="food" aria-pressed="false"><span class="tab-label">식비·주방</span> <span class="cnt">12</span></button>
         <button class="tab" type="button" data-filter="winter" aria-pressed="false"><span class="tab-label">겨울·난방</span> <span class="cnt">11</span></button>
         <button class="tab" type="button" data-filter="bath" aria-pressed="false"><span class="tab-label">욕실·청소</span> <span class="cnt">5</span></button>
-        <button class="tab" type="button" data-filter="fishing" aria-pressed="false"><span class="tab-label">얼음낚시</span> <span class="cnt">3</span></button>
-        <button class="tab" type="button" data-filter="festival" aria-pressed="false"><span class="tab-label">겨울축제·방한</span> <span class="cnt">3</span></button>
+        <a class="tab tab-jump" href="#icefest"><span class="tab-label">🎣 얼음축제</span> <span class="cnt">10</span></a>
         <button class="tab" type="button" data-filter="travel" aria-pressed="false"><span class="tab-label">여행·생활</span> <span class="cnt">3</span></button>
         <button class="tab" type="button" data-filter="coupang" aria-pressed="false"><span class="tab-label">쿠팡</span> <span class="cnt">12</span></button>
     </div>
@@ -578,21 +818,6 @@
         <span class="card-foot">
           <span class="verified">2027-01-01 확인</span>
           <span class="cta coupang">쿠팡에서 가격 확인 <span class="arrow" aria-hidden="true">→</span></span>
-        </span>
-      </a>
-
-      <a class="card" href="https://toss.shopping/_m/FvwXd6Tc" target="_blank" rel="sponsored noopener" data-source="nobrake_hub" data-platform="toss" data-category="festival" data-cat-label="겨울축제·방한" data-today="1" data-item="쟈니베어 군인 핫팩" data-name="쟈니베어 군인 핫팩, 특대형, 180g, 30개">
-        <span class="card-top">
-          <span class="thumb"><img src="images/johnybear_hotpack.jpg" width="72" height="72" alt="쟈니베어 군인 핫팩 상품 사진" loading="lazy"></span>
-          <span class="info">
-            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="cat">겨울축제·방한</span><span class="badge today">🔥 오늘 추천</span></span>
-            <span class="item-name">쟈니베어 군인 핫팩, 특대형, 180g, 30개</span>
-          </span>
-        </span>
-        <span class="note">180g 특대형 핫팩 30개입. 야외 근무·축제·캠핑에서 오래 써요.</span>
-        <span class="card-foot">
-          <span class="verified">2026-12-31 확인</span>
-          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
         </span>
       </a>
 
@@ -884,81 +1109,6 @@
         </span>
       </a>
 
-      <a class="card" href="https://toss.shopping/_m/tySyIp4s" target="_blank" rel="sponsored noopener" data-source="nobrake_hub" data-platform="toss" data-category="fishing" data-cat-label="얼음낚시" data-item="릴 얼음 낚시대" data-name="릴 낚시대 얼음 산천어 웜 송어 채비 빙어 견지대, 1개">
-        <span class="card-top">
-          <span class="thumb"><img src="images/reel_ice_fishing_rod.jpg" width="72" height="72" alt="릴 얼음 낚시대 상품 사진" loading="lazy"></span>
-          <span class="info">
-            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="cat">얼음낚시</span></span>
-            <span class="item-name">릴 낚시대 얼음 산천어 웜 송어 채비 빙어 견지대, 1개</span>
-          </span>
-        </span>
-        <span class="note">얼음 낚시용 릴 낚시대와 산천어·송어·빙어 채비. 견지대까지 들어 있어요.</span>
-        <span class="card-foot">
-          <span class="verified">2026-12-31 확인</span>
-          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
-        </span>
-      </a>
-
-      <a class="card" href="https://toss.shopping/_m/nRVqqIej" target="_blank" rel="sponsored noopener" data-source="nobrake_hub" data-platform="toss" data-category="fishing" data-cat-label="얼음낚시" data-item="YOUNG FISHING 낚시대 세트" data-name="YOUNG FISHING 낚시대 기본패키지 풀 세트 (입문용·보급형)">
-        <span class="card-top">
-          <span class="thumb"><img src="images/young_fishing_rod_set.jpg" width="72" height="72" alt="YOUNG FISHING 낚시대 세트 상품 사진" loading="lazy"></span>
-          <span class="info">
-            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="cat">얼음낚시</span></span>
-            <span class="item-name">YOUNG FISHING 낚시대 기본패키지 풀 세트 (입문용·보급형)</span>
-          </span>
-        </span>
-        <span class="note">입문용·보급형 낚시대 풀 세트. 처음 시작할 때 필요한 기본 구성이에요.</span>
-        <span class="card-foot">
-          <span class="verified">2026-12-31 확인</span>
-          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
-        </span>
-      </a>
-
-      <a class="card" href="https://toss.shopping/_m/PpCSgbXr" target="_blank" rel="sponsored noopener" data-source="nobrake_hub" data-platform="toss" data-category="fishing" data-cat-label="얼음낚시" data-item="금호조침 카드채비" data-name="금호조침 물따라 빙글돌고 6본 카드채비 KS-251, 9호, 1개">
-        <span class="card-top">
-          <span class="thumb"><img src="images/geumho_card_rig.jpg" width="72" height="72" alt="금호조침 카드채비 상품 사진" loading="lazy"></span>
-          <span class="info">
-            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="cat">얼음낚시</span></span>
-            <span class="item-name">금호조침 물따라 빙글돌고 6본 카드채비 KS-251, 9호, 1개</span>
-          </span>
-        </span>
-        <span class="note">빙어용 &#x27;물따라 빙글돌고&#x27; 카드채비 6본(9호). 물결에 따라 움직여요.</span>
-        <span class="card-foot">
-          <span class="verified">2026-12-31 확인</span>
-          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
-        </span>
-      </a>
-
-      <a class="card" href="https://toss.shopping/_m/FNRvWCRc" target="_blank" rel="sponsored noopener" data-source="nobrake_hub" data-platform="toss" data-category="festival" data-cat-label="겨울축제·방한" data-item="브리즈문 캠핑 의자" data-name="브리즈문 파우치형 접이식 휴대용 캠핑 의자 BM118, 탄베이지, 중형, 1개">
-        <span class="card-top">
-          <span class="thumb"><img src="images/breezemoon_chair.jpg" width="72" height="72" alt="브리즈문 캠핑 의자 상품 사진" loading="lazy"></span>
-          <span class="info">
-            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="cat">겨울축제·방한</span></span>
-            <span class="item-name">브리즈문 파우치형 접이식 휴대용 캠핑 의자 BM118, 탄베이지, 중형, 1개</span>
-          </span>
-        </span>
-        <span class="note">접어서 파우치에 넣는 캠핑 의자(BM118). 탄베이지·중형이에요.</span>
-        <span class="card-foot">
-          <span class="verified">2026-12-31 확인</span>
-          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
-        </span>
-      </a>
-
-      <a class="card" href="https://toss.shopping/_m/HkrJL9bD" target="_blank" rel="sponsored noopener" data-source="nobrake_hub" data-platform="toss" data-category="festival" data-cat-label="겨울축제·방한" data-item="방한 터치 장갑" data-name="남녀공용 방한 터치 장갑, 블랙, L, 1개">
-        <span class="card-top">
-          <span class="thumb"><img src="images/winter_touch_gloves.jpg" width="72" height="72" alt="방한 터치 장갑 상품 사진" loading="lazy"></span>
-          <span class="info">
-            <span class="meta-row"><span class="badge toss">토스 특가</span><span class="cat">겨울축제·방한</span></span>
-            <span class="item-name">남녀공용 방한 터치 장갑, 블랙, L, 1개</span>
-          </span>
-        </span>
-        <span class="note">장갑을 낀 채 화면이 눌리는 방한 장갑(블랙·L). 겨울 야외에 좋아요.</span>
-        <span class="card-foot">
-          <span class="verified">2026-12-31 확인</span>
-          <span class="cta toss">토스 특가·최저가 확인 <span class="arrow" aria-hidden="true">→</span></span>
-        </span>
-      </a>
-
       <a class="card" href="https://toss.shopping/_m/nDnP5rOc" target="_blank" rel="sponsored noopener" data-source="nobrake_hub" data-platform="toss" data-category="travel" data-cat-label="여행·생활" data-item="스마텍 맥세이프 보조배터리" data-name="스마텍 고속 무선 미니 맥세이프 보조배터리 10000mAh, 화이트">
         <span class="card-top">
           <span class="thumb"><img src="img/powerbank-toss.webp" width="72" height="72" alt=""></span>
@@ -1006,8 +1156,9 @@
     </div>
 
     <div class="empty" id="empty" role="status">
-      찾는 상품이 없어요 🙈
-      <small>다른 검색어를 입력하거나 ‘전체’ 버튼을 눌러 보세요.</small>
+      <span class="e-msg" id="emptyMsg">찾는 상품이 없어요 🙈</span>
+      <small id="emptySub">다른 검색어를 입력하거나 ‘전체’ 버튼을 눌러 보세요.</small>
+      <a class="e-jump" id="emptyJump" href="#icefest" hidden>🎣 겨울 얼음축제 코너에서 <b id="emptyJumpCnt">0</b>개 찾았어요 →</a>
     </div>
 
     <a class="top-link" href="#finder">▲ 맨 위 · 카테고리 빠른 찾기로 가기</a>
@@ -1025,7 +1176,7 @@
 
 <script>
 (function(){
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab[data-filter]'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
   var resultTitle = document.getElementById('resultTitle');
   var resultCount = document.getElementById('resultCount');
@@ -1033,6 +1184,11 @@
   var empty = document.getElementById('empty');
   var search = document.getElementById('search');
   var clearBtn = document.getElementById('clearBtn');
+  var iceCards = Array.prototype.slice.call(document.querySelectorAll('#icefest .card'));
+  var emptyMsg = document.getElementById('emptyMsg');
+  var emptySub = document.getElementById('emptySub');
+  var emptyJump = document.getElementById('emptyJump');
+  var emptyJumpCnt = document.getElementById('emptyJumpCnt');
   var current = 'all';
   var tabNames = {};
   tabs.forEach(function(t){ tabNames[t.getAttribute('data-filter')] = t.querySelector('.tab-label').textContent.trim(); });
@@ -1074,7 +1230,23 @@
         if (platformOf(el) === 'coupang') coupN++; else tossN++;
       }
     });
+    var iceHits = 0;
+    if (q) {
+      iceCards.forEach(function(el){ if (hay(el).indexOf(q) !== -1) iceHits++; });
+    }
     empty.classList.toggle('show', visible === 0);
+    if (visible === 0) {
+      if (q && iceHits > 0) {
+        emptyMsg.textContent = '이 아래 목록에는 없어요';
+        emptySub.textContent = '대신 🎣 2027 겨울 얼음축제 한방 준비 코너에 모아 두었어요.';
+        emptyJump.hidden = false;
+        emptyJumpCnt.textContent = String(iceHits);
+      } else {
+        emptyMsg.textContent = '찾는 상품이 없어요 🙈';
+        emptySub.textContent = '다른 검색어를 입력하거나 ‘전체’ 버튼을 눌러 보세요.';
+        emptyJump.hidden = true;
+      }
+    }
     var name = tabNames[current] || '전체';
     if (current === 'all') resultTitle.textContent = '전체 추천템';
     else if (current === 'today') resultTitle.textContent = '🔥 오늘 추천';
